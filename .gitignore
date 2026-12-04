@@ -26,3 +26,4 @@ leads.local.jsonl
 .env.local
 google-sheet/Code.local.gs
 .vercel
+dist-server
