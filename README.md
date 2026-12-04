@@ -35,7 +35,7 @@ The same server code runs in dev (via the plugin in `vite.config.ts`) and in pro
 The site runs as a small Node server (`server/prod.ts`, built to `dist-server/prod.js`) behind nginx.
 
 - **First time** (as root on the VPS): `curl -fsSL https://raw.githubusercontent.com/AkshitxVerma/florivest/main/deploy/setup.sh | bash`
-  Installs Node 22, nginx and certbot, runs the site as the `florivest` systemd service, and turns on HTTPS once DNS points at the VPS.
+  Safe on a shared server: adds only its own folder, `florivest` user, systemd service (port 3040) and nginx site, and turns on HTTPS once DNS points at the VPS. It does not change Node or other sites.
 - **DNS at Hostinger:** A record `@` → VPS IP, A record `www` → VPS IP. Then re-run `setup.sh` for HTTPS.
 - **Callback sheet:** put `LEAD_WEBHOOK_URL` and `LEAD_WEBHOOK_SECRET` in `/var/www/florivest/.env.local`, then `systemctl restart florivest`. Without them, leads are saved to `/var/www/florivest/leads.local.jsonl`.
 - **Updates:** push to GitHub, then on the VPS run `bash /var/www/florivest/deploy/update.sh`.
