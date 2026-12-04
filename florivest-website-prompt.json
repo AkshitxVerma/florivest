@@ -1,0 +1,356 @@
+{
+  "project": {
+    "name": "Florivest — Authorized Person of Angel One Limited",
+    "type": "Single-page lead-generation website (with optional /news and /legal routes)",
+    "location": "Delhi, India",
+    "primary_goal": "Get visitors to open a free Demat account through the Angel One partner link",
+    "secondary_goal": "Capture callback leads for people who do not finish online KYC",
+    "audience": "First-time and returning retail investors in Delhi NCR, mostly on mobile, many unsure about KYC and app setup",
+    "role_for_builder": "You are a senior web designer and front-end developer. Build a distinctive, editorial, hand-crafted site. It must not look like a generic AI template."
+  },
+
+  "placeholders_to_fill": {
+    "ANGEL_ONE_PARTNER_LINK": "https://<your-angel-one-referral-or-ap-link>",
+    "AP_REGISTERED_NAME": "<Exact name as registered with the exchanges>",
+    "AP_REGISTRATION_NUMBERS": "<NSE AP No. / BSE AP No. / MCX AP No., exactly as issued>",
+    "OFFICE_ADDRESS_DELHI": "<Full office address>",
+    "PHONE": "+91-XXXXXXXXXX",
+    "WHATSAPP_NUMBER": "91XXXXXXXXXX",
+    "EMAIL": "<contact email>",
+    "ANGEL_ONE_SEBI_REG_NO": "INZ000161534 (verify against Angel One's current AP compliance kit before launch)",
+    "ANGEL_ONE_REGISTERED_OFFICE": "601, 6th Floor, Ackruti Centre Point, Central Road, MIDC, Andheri (East), Mumbai – 400093 (verify before launch)",
+    "ANGEL_ONE_OTHER_REGISTRATIONS": "CDSL DP, AMFI ARN, compliance officer name/email — copy from Angel One's AP compliance kit"
+  },
+
+  "brand": {
+    "source": "Florivest logo system 1.0 (phyllotaxis / sunflower mark, 144 seeds at the golden angle 137.5°; brass centre = principal, green rings = growth)",
+    "colour_rule": "Use the LOGO colours, not generic navy/orange. Forest replaces 'navy' as the trust colour, Paper replaces 'white' as the ground, Moss is the 'green' accent and Brass is the warm accent in place of orange.",
+    "palette": {
+      "forest": { "hex": "#12322A", "role": "Primary. Hero background, headings, footer, primary buttons on light ground" },
+      "moss": { "hex": "#3E7A5C", "role": "Support. Positive price change, links, focus rings, chart lines" },
+      "brass": { "hex": "#B0853A", "role": "Accent. Main CTA button, highlights, the 'seed' dot motif, SIP 'returns' segment. Use sparingly" },
+      "paper": { "hex": "#F3EFE4", "role": "Ground. Page background for light sections, text on forest" },
+      "page_bg": { "hex": "#FBF9F4", "role": "Lightest background for long sections and cards" },
+      "ink": { "hex": "#1B1B18", "role": "Body text" },
+      "mute": { "hex": "#5D5B54", "role": "Secondary text, captions" },
+      "line": { "hex": "#E2DDD0", "role": "Borders and dividers" },
+      "loss_red": { "hex": "#B4483C", "role": "Negative price change only (muted brick red that sits with the palette)" },
+      "dark_mode": { "bg": "#0E1F1A", "card": "#132A23", "ink": "#ECE8DD", "line": "#24382F" }
+    },
+    "proportion": "About 60% paper/off-white, 30% forest, 10% brass and moss. Brass is a spice, never a background for large areas except the main CTA.",
+    "typography": {
+      "ui_and_headings": "Manrope (400/500/700) — matches the wordmark",
+      "editorial_and_long_text": "Newsreader (400/500, optical sizes) — for section intros, pull quotes and news headlines",
+      "numbers": "Manrope with font-variant-numeric: tabular-nums for all prices, percentages and calculator output",
+      "google_fonts_url": "https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap"
+    },
+    "logo_assets": {
+      "header_light": "svg/logo-horizontal.svg",
+      "header_on_forest": "svg/logo-horizontal-reversed.svg",
+      "footer": "svg/logo-stacked-reversed.svg",
+      "mark_only": "svg/mark.svg and svg/mark-reversed.svg",
+      "favicon": "svg/favicon.svg plus png/favicon-16/32/48.png",
+      "app_icon_og_image": "png/app-icon-512.png",
+      "rules": "Keep clear space equal to the wordmark x-height. Minimum horizontal logo width 120px, mark alone 24px. Never stretch, recolour, rotate or place on low contrast."
+    },
+    "voice": "Calm, plain, confident. Short sentences. Brand line: 'Patient money grows.' No hype, no urgency tricks, no promises about returns."
+  },
+
+  "design_direction": {
+    "concept": "A printed investment field-guide meets a quiet Delhi desk. Editorial layout, generous white space, real content hierarchy.",
+    "signature_motif": "The sunflower seed spiral. Re-draw it in code (seed n at angle n × 137.5°, radius √n) as an animated SVG/canvas that slowly 'blooms' in the hero, then reuse single brass seeds as bullets, section markers, the slider thumb and the loading indicator.",
+    "anti_ai_slop_rules": [
+      "No purple/blue gradients, no glassmorphism blobs, no neon, no generic 3D coins or stock-photo handshakes",
+      "No emoji icons; use a single thin-line icon set (Lucide or Phosphor, 1.5px stroke) tinted forest",
+      "No identical 3×3 card grids everywhere; vary layouts (asymmetric split, numbered list, bento with one large card)",
+      "No centred-everything; use a 12-column grid with left-aligned editorial text and deliberate offsets",
+      "No fake testimonials, fake user counts, fake ratings or fake 'as seen on' logos",
+      "Real section numbering like a booklet: 01 Open, 02 Offer, 03 Why us, 04 Plan, 05 Talk",
+      "Hairline 1px dividers in --line, 14px card radius, soft shadows only on hover"
+    ],
+    "layout": {
+      "max_content_width": "1240px",
+      "section_padding": "clamp(48px, 7vw, 112px) vertical",
+      "breakpoints": "Mobile-first; two-column spreads stack under 720px",
+      "spacing_scale": "4 / 8 / 12 / 16 / 24 / 32 / 48 / 72 / 112"
+    },
+    "motion": {
+      "principles": "Slow, organic, purposeful. 200–400ms ease-out for UI, 1.2–2s for the hero bloom.",
+      "examples": [
+        "Hero spiral seeds fade and scale in one by one from the centre outward",
+        "Sections reveal with a 12px upward fade on scroll (IntersectionObserver)",
+        "Buttons: brass fill slides in from the left on hover",
+        "Ticker scrolls continuously and pauses on hover/focus"
+      ],
+      "accessibility": "Respect prefers-reduced-motion: show the spiral fully drawn and stop the ticker marquee (switch it to a static, swipeable row)"
+    },
+    "dark_mode": "Support prefers-color-scheme with the dark tokens above and a small toggle in the header"
+  },
+
+  "sections": [
+    {
+      "id": "market-ticker-bar",
+      "name": "Live market strip (top of page)",
+      "placement": "Thin sticky bar above the header, forest background, paper text",
+      "content": "NIFTY 50, SENSEX, NIFTY BANK, INDIA VIX, plus 10–15 large-cap stocks (RELIANCE, HDFCBANK, ICICIBANK, INFY, TCS, SBIN, BHARTIARTL, ITC, LT, AXISBANK, KOTAKBANK, HINDUNILVR, MARUTI, SUNPHARMA, TATAMOTORS)",
+      "per_item": "Symbol · last price · change · % change, with a small moss ▲ or brick ▼",
+      "hover_behaviour": "Hovering (or tapping on mobile) a symbol opens a small card with: day open/high/low, previous close, 52-week range bar, a 1-day sparkline, and the time of the last update",
+      "market_status_pill": "Shows 'Market open' (moss dot, pulsing) or 'Market closed' based on NSE hours 09:15–15:30 IST, Mon–Fri, excluding NSE holidays",
+      "required_label": "'Prices may be delayed. For information only. Not a recommendation.' shown in the hover card and in the bar's info tooltip",
+      "must_not": "No 'top gainers to buy', no arrows suggesting action, no 'trending picks'"
+    },
+    {
+      "id": "header",
+      "content": "Horizontal logo, nav links (Services, Why Florivest, SIP Calculator, Market News, Contact), dark-mode toggle, small 'Open Free Demat Account' button that turns solid brass after scrolling past the hero",
+      "mobile": "Logo + burger menu; full-screen menu on paper background with large Newsreader links"
+    },
+    {
+      "id": "hero",
+      "name": "Top banner",
+      "background": "Forest #12322A with the animated sunflower spiral on the right (desktop) or behind the text at 12% opacity (mobile)",
+      "eyebrow": "Authorized Person of Angel One Limited · Delhi",
+      "headline_options": [
+        "Start your investing journey with a desk you can actually visit.",
+        "Open your Demat account. Get a real person in Delhi to help.",
+        "Patient money grows. Start it the right way."
+      ],
+      "subheadline": "Free Demat account with Angel One, set up with personal help on KYC, the app and your first steps.",
+      "primary_cta": {
+        "label": "Open Free Demat Account",
+        "style": "Brass #B0853A fill, forest text, 56px tall, arrow icon",
+        "action": "Open ANGEL_ONE_PARTNER_LINK in a new tab (rel='noopener'), fire analytics event 'cta_open_account_click'"
+      },
+      "secondary_cta": {
+        "label": "Request a Callback",
+        "style": "Paper outline button on forest",
+        "action": "Smooth-scroll to #callback and focus the Name field"
+      },
+      "trust_strip": "Three short facts in a hairline row: 'In-person help in Delhi' · 'Funds go only to Angel One' · 'SEBI-registered broker: Angel One Ltd'. No invented numbers."
+    },
+    {
+      "id": "services",
+      "name": "01 — What we offer",
+      "layout": "Bento grid: one large card (Stocks & Intraday) and four smaller cards",
+      "cards": [
+        { "title": "Stocks & Intraday", "text": "Buy and hold shares or trade within the day on NSE and BSE through the Angel One platform." },
+        { "title": "Futures & Options (F&O)", "text": "Access equity, index and commodity derivatives. We help you understand margin and risk disclosures before you start." },
+        { "title": "Mutual Funds & SIPs", "text": "Start a monthly SIP or lump sum in mutual funds from the same account." },
+        { "title": "IPOs", "text": "Apply to IPOs with UPI from the app; we can walk you through your first application." },
+        { "title": "Angel One App", "text": "One app for stocks, F&O, mutual funds and IPOs. We help you set it up and learn the screens." }
+      ],
+      "card_style": "Paper background, 1px line border, thin-line icon in forest, a single brass seed in the corner; on hover lift 2px and the seed grows",
+      "fno_note": "Add the SEBI F&O risk line under the F&O card: '9 out of 10 individual traders in equity F&O incurred net losses (SEBI study).' Link to SEBI's study."
+    },
+    {
+      "id": "why-us",
+      "name": "02 — Why open through Florivest instead of directly online",
+      "layout": "Asymmetric split: left a large Newsreader statement, right a numbered list",
+      "statement": "Same Angel One account, same pricing. The difference is a person who picks up the phone.",
+      "points": [
+        { "title": "A desk in Delhi", "text": "Visit us or call us. Talk to the same person every time." },
+        { "title": "KYC and onboarding help", "text": "We help with documents, e-sign, bank linking and the in-person verification step so your account does not get stuck." },
+        { "title": "Answers to platform doubts", "text": "How to place an order, add funds, read your contract note, start a SIP, apply for an IPO." },
+        { "title": "Your money stays with Angel One", "text": "All funds and securities move only between you and Angel One Limited." }
+      ],
+      "extra": "A 4-step horizontal timeline: 1 Tap 'Open account' → 2 Complete KYC (10 min) → 3 We call to help if you get stuck → 4 Start investing in the app"
+    },
+    {
+      "id": "sip-calculator",
+      "name": "03 — SIP calculator",
+      "layout": "Two columns: sliders on the left, result card + chart on the right",
+      "inputs": [
+        { "label": "Monthly investment", "type": "range + editable number", "min": 500, "max": 100000, "step": 500, "default": 5000, "format": "₹ with Indian grouping (₹1,00,000)" },
+        { "label": "Time period", "type": "range", "min": 1, "max": 30, "step": 1, "default": 10, "unit": "years" },
+        { "label": "Assumed annual return (you choose)", "type": "range", "min": 1, "max": 20, "step": 0.5, "default": 12, "unit": "%" }
+      ],
+      "formula": "FV = P × [((1 + i)^n − 1) / i] × (1 + i), where i = annual rate / 12 / 100 and n = years × 12",
+      "outputs": "Invested amount, estimated gains, total value — in ₹ with lakh/crore words underneath (e.g. '₹11.6 lakh')",
+      "visual": "Stacked area chart (invested in forest, gains in brass) over the years, plus a donut split. Slider thumb is a brass seed.",
+      "after_result_cta": "'Want help starting a SIP? Request a callback' → pre-selects 'Mutual Funds & SIPs' in the form",
+      "required_disclaimer": "Shown directly under the result, not hidden: 'This is an illustration using the return rate you chose. It is not a promise or a guarantee of returns. Mutual fund investments are subject to market risks; read all scheme-related documents carefully. Past performance does not indicate future returns.'"
+    },
+    {
+      "id": "market-news",
+      "name": "04 — Market News (live)",
+      "layout": "Editorial magazine grid: one lead story with image, three secondary stories, then a compact list. 'Load more' button. Category chips: Markets, Economy, IPOs, Mutual Funds, Policy/RBI/SEBI",
+      "card_content": "Headline in Newsreader, source name, relative time ('12 min ago'), a 1–2 line snippet, and 'Read on <source> ↗' link that opens the original article",
+      "refresh": "Fetch on load and every 10 minutes; show 'Updated hh:mm IST'",
+      "states": "Skeleton cards while loading; friendly fallback text if the feed fails",
+      "copyright_rule": "Show only headline, source, short snippet and the publisher's own thumbnail link. Never copy full articles. Always link to the original.",
+      "compliance_filter": "Before showing any item, drop headlines or snippets that match tip-style language: /\\b(buy|sell|target price|stop ?loss|stocks? to (buy|watch)|multibagger|tips?|recommend(ation|s)?|calls?|guaranteed|sure.?shot|jackpot)\\b/i",
+      "label": "'Headlines from third-party publishers. Florivest does not write or endorse them and they are not investment recommendations.'",
+      "optional_blog": "Also support hand-written educational posts (e.g. 'How to complete KYC on Angel One', 'What is a Demat account?') from a markdown folder or headless CMS, tagged 'From the desk'. Education only, never stock-specific views."
+    },
+    {
+      "id": "callback",
+      "name": "05 — Request a callback",
+      "layout": "Forest panel with paper card; left side has a short line 'Started KYC and got stuck? We will call you.' plus office hours and address",
+      "fields": [
+        { "name": "name", "label": "Your name", "type": "text", "required": true, "autocomplete": "name" },
+        { "name": "phone", "label": "Phone number", "type": "tel", "required": true, "prefix": "+91", "validation": "^[6-9]\\d{9}$", "inputmode": "numeric" },
+        { "name": "interest", "label": "What do you want to invest in?", "type": "select", "required": true, "options": ["Stocks & Intraday", "Futures & Options", "Mutual Funds & SIPs", "IPOs", "Not sure yet — need guidance on the app"] }
+      ],
+      "consent_checkbox": {
+        "required": true,
+        "default": "unchecked",
+        "text": "I agree that Florivest, an Authorized Person of Angel One Limited, may call or WhatsApp me about opening an account and using the platform. This overrides my DND registration for this purpose. I can withdraw consent any time."
+      },
+      "privacy": "Link to a short privacy notice (DPDP Act 2023): what is collected, why, how long it is kept, how to ask for deletion",
+      "spam_protection": "Hidden honeypot field + Cloudflare Turnstile (invisible)",
+      "submission": "POST to a serverless function that stores the lead (Google Sheet via Apps Script, Supabase table, or email) and sends an instant WhatsApp/email notification to the owner",
+      "success_state": "Inline message with a brass seed animation: 'Thanks, <name>. We will call you within one working day.' plus a button to continue opening the account",
+      "analytics": "Event 'lead_submitted' with interest value (no personal data in analytics)"
+    },
+    {
+      "id": "faq",
+      "name": "Common questions (added)",
+      "items": [
+        "Is the Demat account really free to open?",
+        "What documents do I need for KYC?",
+        "Who holds my money and shares?",
+        "Is Florivest a SEBI-registered broker?  (Answer: No. Florivest is an Authorized Person of Angel One Limited, which is the SEBI-registered stock broker.)",
+        "How do I raise a complaint?"
+      ],
+      "style": "Accordion with Newsreader questions, answers in Manrope; add FAQPage schema.org markup"
+    },
+    {
+      "id": "whatsapp-float",
+      "name": "Floating WhatsApp button",
+      "placement": "Fixed bottom-right, 56px circle, 20px from edges, above the cookie bar",
+      "style": "Forest circle with a paper WhatsApp glyph and a small brass ring; a gentle one-time pulse 4s after load; tooltip 'Chat with us'",
+      "link": "https://wa.me/WHATSAPP_NUMBER?text=Hi%20Florivest%2C%20I%20want%20help%20opening%20a%20Demat%20account",
+      "accessibility": "aria-label='Chat with Florivest on WhatsApp'; not covering the footer text on mobile"
+    },
+    {
+      "id": "footer",
+      "name": "Mandatory SEBI compliance footer",
+      "background": "Forest #12322A, paper text, minimum 14px font size, full contrast — must be readable, not grey fine print",
+      "blocks": [
+        {
+          "title": "About us",
+          "text": "AP_REGISTERED_NAME — Authorized Person of Angel One Limited. AP Registration No.: AP_REGISTRATION_NUMBERS. Office: OFFICE_ADDRESS_DELHI. Phone: PHONE. Email: EMAIL."
+        },
+        {
+          "title": "Stock broker",
+          "text": "Angel One Limited, SEBI Registration No.: ANGEL_ONE_SEBI_REG_NO. Registered Office: ANGEL_ONE_REGISTERED_OFFICE. ANGEL_ONE_OTHER_REGISTRATIONS."
+        },
+        {
+          "title": "Important notice",
+          "style": "Brass left border, bold",
+          "text": "We do not accept cash, cheques, or securities in our personal/firm name—all funds go directly to Angel One."
+        },
+        {
+          "title": "Grievances",
+          "links": [
+            { "label": "SEBI SCORES", "url": "https://scores.sebi.gov.in" },
+            { "label": "SMART ODR (Online Dispute Resolution)", "url": "https://smartodr.in" },
+            { "label": "Angel One grievance and investor charter", "url": "<link from Angel One's AP kit>" }
+          ],
+          "text": "For complaints, first contact us or Angel One. If unresolved, you may lodge a complaint on SEBI SCORES or use SMART ODR."
+        },
+        {
+          "title": "Risk disclaimer",
+          "text": "Investments in securities market are subject to market risks, read all the related documents carefully before investing. Mutual fund investments are subject to market risks, read all scheme related documents carefully. Brokerage will not exceed SEBI-prescribed limits. Florivest does not provide investment advice, stock tips or recommendations."
+        },
+        {
+          "title": "Exchange-mandated notices (from Angel One's AP kit)",
+          "text": "Include the standard 'Prevent unauthorised transactions in your account', 'KYC is one-time', and 'No need to issue cheques for IPO — use UPI/ASBA' notices exactly as supplied by Angel One."
+        }
+      ],
+      "bottom_row": "© year Florivest · Privacy · Terms · Disclosures · Investor Charter"
+    }
+  ],
+
+  "live_data_integration": {
+    "important": "Never call third-party market or news APIs straight from the browser with secret keys. Use a small serverless proxy (Vercel / Netlify / Cloudflare Workers) that caches responses, hides keys and adds CORS headers.",
+    "stock_prices": {
+      "recommended": {
+        "name": "Angel One SmartAPI (LTP / market data / WebSocket)",
+        "why": "You are an Angel One partner, so this is the natural source. Free API access for Angel One account holders; supports LTP, OHLC and real-time WebSocket streaming.",
+        "how": "Serverless function logs in with API key + client code + TOTP, calls the LTP/quote endpoint for the symbol list every 15–30s during market hours, caches the result, and the front-end polls /api/ticker. Keep all credentials in environment variables.",
+        "verify": "Confirm with Angel One that displaying its data on a public website is allowed under your AP agreement."
+      },
+      "fallback_no_backend": {
+        "name": "TradingView free Ticker Tape / Single Quote widgets",
+        "how": "Embed the widget with symbols like 'BSE:RELIANCE' or 'NSE:NIFTY'; style with the light/dark theme options; wrap in the forest bar.",
+        "limits": "Free Indian exchange data is delayed (around 15 min) and the widget's look cannot be fully matched to the brand; use only if the custom ticker is not ready."
+      },
+      "fallback_unofficial": "Yahoo Finance chart endpoint (RELIANCE.NS, ^NSEI, ^BSESN) through the proxy — unofficial and can break; dev/testing only",
+      "display_rules": "Label data as possibly delayed. Show the last update time. Freeze values and show 'Market closed' after 15:30 IST."
+    },
+    "news": {
+      "recommended_zero_cost": {
+        "name": "Publisher RSS feeds parsed server-side",
+        "examples": "Economic Times Markets, Moneycontrol, Livemint Markets, Business Standard Markets, PIB/RBI/SEBI press releases",
+        "how": "Serverless function fetches the feeds every 10 minutes, merges, de-duplicates by URL, applies the compliance keyword filter, caches as JSON at /api/news"
+      },
+      "api_option": {
+        "name": "NewsData.io (free tier: 200 credits/day, country=in, category=business)",
+        "limits": "Free tier is delayed and has no full article content; its own documents are unclear about commercial use — confirm before launch."
+      },
+      "avoid": "NewsAPI.org free plan (development only, not for production websites)"
+    }
+  },
+
+  "compliance_guardrails": {
+    "must_include": [
+      "'Authorized Person of Angel One Limited' near the logo in the hero eyebrow AND in the footer",
+      "AP registration number(s) and Angel One's SEBI registration number",
+      "No-cash/cheque/securities notice, exact wording",
+      "SCORES and SMART ODR links",
+      "Standard market risk disclaimer",
+      "Illustration-only disclaimer next to the SIP calculator"
+    ],
+    "strictly_avoid": {
+      "content": [
+        "Stock tips, buy/sell calls, target prices, 'stocks to watch' lists",
+        "Any 'guaranteed', 'assured', 'sure-shot', 'risk-free' or 'double your money' claims",
+        "Testimonials that mention profits, fake reviews, or invented user counts",
+        "Showing past returns of specific stocks or funds as a selling point",
+        "Pricing or brokerage claims that differ from Angel One's official pricing"
+      ],
+      "banned_words": ["Advisor", "Adviser", "Advisory", "Wealth Management", "Wealth Manager", "Portfolio Management", "PMS", "Investment Advice", "Financial Planner", "Research Analyst", "Guaranteed Returns", "Assured Returns"],
+      "allowed_titles": ["Authorized Person", "Partner", "Angel One Partner"],
+      "build_check": "Add a lint script that fails the build if any banned word appears in rendered HTML, meta tags, alt text or the news feed output"
+    },
+    "brand_sheet_conflict": "The Florivest brand sheet's business-card mockup says 'Wealth advisor'. Do not reuse that title anywhere on the website, meta tags or social cards."
+  },
+
+  "extras_recommended": [
+    "Small 'Market hours today' widget near the ticker with NSE holiday awareness",
+    "A short 'How KYC works' checklist with documents needed (PAN, Aadhaar linked to mobile, bank proof, signature, selfie)",
+    "Google Business Profile map embed for the Delhi office (lazy-loaded)",
+    "Hindi/English language toggle for headings and form labels",
+    "Sticky bottom CTA bar on mobile: 'Open Free Demat Account' | 'Call us'",
+    "Exit-intent (desktop only, once per session): 'Stuck on KYC? Get a callback' — no countdown timers or pressure tactics"
+  ],
+
+  "technical": {
+    "stack": "Next.js (App Router) or Astro + Tailwind CSS with the palette as CSS variables; TypeScript; serverless routes for /api/ticker, /api/news, /api/lead",
+    "charts": "Lightweight: uPlot or hand-written SVG for sparklines; Recharts/Chart.js acceptable for the SIP chart",
+    "performance": "Lighthouse 90+ on mobile; LCP under 2.5s; fonts self-hosted with font-display: swap; spiral drawn in SVG/canvas (no heavy video); ticker and news lazy-hydrated",
+    "accessibility": "WCAG 2.2 AA; visible focus rings in moss; all prices also readable by screen readers (aria-live='polite' updated at most once a minute); colour is never the only signal for up/down (use ▲▼ and +/−)",
+    "seo": {
+      "title": "Florivest | Open a Free Demat Account in Delhi | Authorized Person of Angel One",
+      "meta_description": "Open a free Angel One Demat account with personal help in Delhi. KYC support, app setup and answers to your platform questions. Authorized Person of Angel One Limited.",
+      "schema": "LocalBusiness (FinancialService) with address and hours, FAQPage, BreadcrumbList",
+      "og_image": "Forest background, spiral mark, 'Open your Demat account with a desk in Delhi'"
+    },
+    "analytics": "GA4 or Plausible: cta_open_account_click, callback_open, lead_submitted, whatsapp_click, sip_calculated, news_click",
+    "cookie_banner": "Minimal, with Reject as visible as Accept; analytics only after consent",
+    "security": "All API keys in env vars; rate-limit /api/lead; sanitise inputs; HTTPS only; add security headers (CSP, HSTS)"
+  },
+
+  "acceptance_checklist": [
+    "Colours come only from the Florivest palette; no navy or orange appears",
+    "Hero has the brass 'Open Free Demat Account' button linking to the partner URL and a 'Request a Callback' button that scrolls to the form",
+    "Ticker shows live/near-live NIFTY, SENSEX and stocks with hover cards and a delay notice",
+    "News section loads real articles from a free source, filtered for tip-style language, linking out to publishers",
+    "SIP calculator updates instantly and shows the disclaimer under the result",
+    "Callback form has exactly 3 fields + a required consent checkbox, validates Indian mobile numbers, and stores the lead",
+    "WhatsApp button is visible bottom-right on every page",
+    "Footer contains every mandatory SEBI item listed above in readable text",
+    "Banned-word lint passes; no stock tips or return guarantees anywhere",
+    "Works well at 360px wide, in dark mode, and with reduced motion"
+  ]
+}

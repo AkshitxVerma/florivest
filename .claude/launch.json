@@ -1,0 +1,6 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    { "name": "florivest", "runtimeExecutable": "sh", "runtimeArgs": ["-c", "cd \"$HOME/Documents/florivest-site\" && PATH=/opt/homebrew/bin:$PATH ./node_modules/.bin/vite --port 5179 --strictPort"], "port": 5179 }
+  ]
+}
