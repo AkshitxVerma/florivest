@@ -5,9 +5,10 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "tsc -b && vite build",
+    "build": "tsc -b && vite build && vite build --ssr server/prod.ts --outDir dist-server",
     "lint": "oxlint",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "start": "node dist-server/prod.js"
   },
   "dependencies": {
     "@gsap/react": "^2.1.2",

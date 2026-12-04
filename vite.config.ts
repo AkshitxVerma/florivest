@@ -35,8 +35,8 @@ function devApi(): Plugin {
   }
 }
 
-export default defineConfig(({ mode }) => {
+export default defineConfig(({ mode, isSsrBuild }) => {
   // Make LEAD_WEBHOOK_URL / LEAD_WEBHOOK_SECRET from .env.local available to the dev API
   for (const [k, v] of Object.entries(loadEnv(mode, process.cwd(), 'LEAD_'))) process.env[k] ??= v
-  return { plugins: [react(), devApi()] }
+  return { plugins: [react(), devApi()], build: isSsrBuild ? { copyPublicDir: false } : {} }
 })

@@ -28,13 +28,20 @@ All in `src/config.ts`:
 | Market news | `server/news.ts` | RSS: Economic Times, Mint, BusinessLine. Tip-style headlines are filtered out (`TIP_PATTERN`). |
 | Callback leads | `server/lead.ts` | Google Sheet via `google-sheet/Code.gs` — see `google-sheet/SETUP.md`. Needs `LEAD_WEBHOOK_URL` + `LEAD_WEBHOOK_SECRET`. Without a URL, local dev writes to `leads.local.jsonl`; the live site refuses to drop leads silently. |
 
-The same server code runs in dev (via the plugin in `vite.config.ts`) and on Vercel (`api/*.ts`).
+The same server code runs in dev (via the plugin in `vite.config.ts`) and in production (`server/prod.ts`).
 
-## Deploy (Vercel)
+## Deploy (Hostinger VPS)
 
-1. Push this folder to a GitHub repo and import it in Vercel (framework: Vite).
-2. Add the env vars `LEAD_WEBHOOK_URL` and `LEAD_WEBHOOK_SECRET` (values in `.env.local`).
-3. Deploy. `/api/ticker`, `/api/news` and `/api/lead` become serverless functions automatically.
+The site runs as a small Node server (`server/prod.ts`, built to `dist-server/prod.js`) behind nginx.
+
+- **First time** (as root on the VPS): `curl -fsSL https://raw.githubusercontent.com/AkshitxVerma/florivest/main/deploy/setup.sh | bash`
+  Installs Node 22, nginx and certbot, runs the site as the `florivest` systemd service, and turns on HTTPS once DNS points at the VPS.
+- **DNS at Hostinger:** A record `@` → VPS IP, A record `www` → VPS IP. Then re-run `setup.sh` for HTTPS.
+- **Callback sheet:** put `LEAD_WEBHOOK_URL` and `LEAD_WEBHOOK_SECRET` in `/var/www/florivest/.env.local`, then `systemctl restart florivest`. Without them, leads are saved to `/var/www/florivest/leads.local.jsonl`.
+- **Updates:** push to GitHub, then on the VPS run `bash /var/www/florivest/deploy/update.sh`.
+- Logs: `journalctl -u florivest -f`. Run locally: `npm run build && npm start` (port 3000).
+
+`api/*.ts` are optional Vercel functions and are not used on the VPS.
 
 ## Compliance notes
 
