@@ -1,0 +1,90 @@
+import { site, whatsappHref } from '../config';
+import { Alert, Arrow, WhatsApp } from './Icons';
+
+export default function Footer() {
+  const year = new Date().getFullYear();
+  return (
+    <>
+      <footer className="footer" id="disclosures">
+        <div className="wrap">
+          <div className="footer-top">
+            <div className="footer-brand">
+              <img src="/brand/logo-stacked-reversed.svg" alt="Florivest" width={150} />
+              <p>Patient money grows.</p>
+            </div>
+            <div className="footer-cols">
+              <div>
+                <h4>About us</h4>
+                <p>
+                  <strong>{site.apName}</strong> — Authorized Person of Angel One Limited.<br />
+                  AP Registration No.: {site.apRegistration}<br />
+                  {site.officeAddress}<br />
+                  {site.phoneDisplay} · {site.email}
+                </p>
+              </div>
+              <div>
+                <h4>Stock broker</h4>
+                <p>
+                  <strong>Angel One Limited</strong><br />
+                  SEBI Registration No.: {site.angelOne.sebiReg}<br />
+                  Registered Office: {site.angelOne.registeredOffice}<br />
+                  {site.angelOne.otherRegs}
+                </p>
+              </div>
+              <div>
+                <h4>Grievances</h4>
+                <ul>
+                  <li><a href="https://scores.sebi.gov.in" target="_blank" rel="noopener">SEBI SCORES</a></li>
+                  <li><a href="https://smartodr.in" target="_blank" rel="noopener">SMART ODR (Online Dispute Resolution)</a></li>
+                  <li><a href={site.angelOne.grievanceLink} target="_blank" rel="noopener">Angel One investor charter &amp; grievances</a></li>
+                </ul>
+                <p style={{ marginTop: 10, fontSize: 13.5 }}>For complaints, contact us or Angel One first. If unresolved, you may lodge a complaint on SEBI SCORES or use SMART ODR.</p>
+              </div>
+              <div>
+                <h4>Explore</h4>
+                <ul>
+                  <li><a href="#services">Services</a></li>
+                  <li><a href="#sip">SIP calculator</a></li>
+                  <li><a href="#news">Market news</a></li>
+                  <li><a href="#callback">Request a callback</a></li>
+                  <li><a href={site.partnerLink} target="_blank" rel="noopener">Open free Demat account</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div className="notice" role="note">
+            <Alert />
+            <strong>We do not accept cash, cheques, or securities in our personal/firm name—all funds go directly to Angel One.</strong>
+          </div>
+
+          <div className="risk-block">
+            <h4>Disclaimer</h4>
+            <p>Investments in securities market are subject to market risks, read all the related documents carefully before investing.</p>
+            <p>Mutual fund investments are subject to market risks, read all scheme related documents carefully. Past performance is not indicative of future returns.</p>
+            <p>Florivest is an Authorized Person of Angel One Limited and does not provide investment advice, stock tips or buy/sell recommendations. Brokerage will not exceed SEBI-prescribed limits. Market prices on this site may be delayed and are for information only. News headlines belong to their publishers.</p>
+            <p>Prevent unauthorised transactions in your account — update your mobile number and email with your broker and depository participant, and receive transaction alerts directly from the exchange and depository. KYC is a one-time exercise. No need to issue cheques for IPO subscriptions — apply using UPI/ASBA.</p>
+          </div>
+
+          <div className="footer-bottom">
+            <span>© {year} Florivest. Authorized Person of Angel One Limited.</span>
+            <nav aria-label="Legal">
+              <a href="#disclosures">Disclosures</a>
+              <a href={site.angelOne.grievanceLink} target="_blank" rel="noopener">Investor charter</a>
+              <a href="#callback">Privacy</a>
+            </nav>
+          </div>
+        </div>
+      </footer>
+
+      <a className="wa ping" href={whatsappHref()} target="_blank" rel="noopener" aria-label="Chat with Florivest on WhatsApp" data-event="whatsapp_click">
+        <WhatsApp />
+        <span className="tip">Chat with us</span>
+      </a>
+      <div className="mbar">
+        <a className="btn btn-brass" href={site.partnerLink} target="_blank" rel="noopener">Open Free Demat Account <Arrow /></a>
+        <a className="btn btn-ghost" href={site.phoneHref} aria-label="Call us">Call</a>
+      </div>
+    </>
+  );
+}
