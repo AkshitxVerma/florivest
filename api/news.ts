@@ -1,4 +1,4 @@
-import { getNews } from '../server/news';
+import { getNews } from '../server/news.js';
 export default async function handler(_req: any, res: any) {
   try {
     res.setHeader('cache-control', 's-maxage=600, stale-while-revalidate=1200');
