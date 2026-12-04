@@ -6,14 +6,14 @@
 export const site = {
   brand: 'Florivest',
   partnerLink: 'https://www.angelone.in/open-demat-account', // [ADD your Angel One partner/referral link]
-  apName: '[ADD registered AP name]',
+  apName: 'MEKB',
   apRegistration: '[ADD NSE / BSE / MCX AP registration no.]',
-  officeAddress: '[ADD office address], New Delhi',
+  officeAddress: 'Dwarka Sector 27, near Yashobhoomi Convention Centre, New Delhi',
   officeHours: 'Mon–Sat, 9:30 am – 6:30 pm',
-  phoneDisplay: '+91 [ADD phone]',
-  phoneHref: 'tel:+910000000000', // [ADD]
-  whatsappNumber: '910000000000', // [ADD] digits only, with 91
-  email: '[ADD email]',
+  // Contact is WhatsApp + the callback form only (no direct calling).
+  whatsappDisplay: '+91 78277 64515',
+  whatsappNumber: '917827764515', // digits only, with 91
+  email: '', // optional: shown only when filled in
   angelOne: {
     // Verify both against Angel One's current AP compliance kit before launch.
     sebiReg: 'INZ000161534',
@@ -22,6 +22,9 @@ export const site = {
     grievanceLink: 'https://www.angelone.in/investor-charter' // [VERIFY link from Angel One's AP kit]
   }
 };
+
+/** True once a value has been filled in (not empty and not an [ADD …] placeholder). */
+export const filled = (v: string) => !!v && !v.includes('[ADD');
 
 export const whatsappHref = (text = 'Hi Florivest, I want help opening a Demat account') =>
   `https://wa.me/${site.whatsappNumber}?text=${encodeURIComponent(text)}`;

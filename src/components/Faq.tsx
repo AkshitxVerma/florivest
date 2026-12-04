@@ -6,7 +6,7 @@ export const FAQS = [
   ['Who holds my money and shares?', 'Angel One Limited. You add funds directly to your Angel One account from your own bank account, and your shares sit in your own Demat account. We never collect cash, cheques or securities.'],
   ['Is Florivest a SEBI-registered broker?', 'No. Florivest is an Authorized Person of Angel One Limited. Angel One Limited is the SEBI-registered stock broker; we help you open and use your account with them.'],
   ['Do you give stock tips or tell me what to buy?', 'No. We help with account opening, KYC and how to use the platform. We do not give tips, buy/sell calls or investment advice.'],
-  ['How do I raise a complaint?', 'Call or email us first, or contact Angel One. If it isn’t resolved, you can lodge a complaint on SEBI SCORES (scores.sebi.gov.in) or start online dispute resolution through SMART ODR (smartodr.in).']
+  ['How do I raise a complaint?', 'Message us on WhatsApp first, or contact Angel One. If it isn’t resolved, you can lodge a complaint on SEBI SCORES (scores.sebi.gov.in) or start online dispute resolution through SMART ODR (smartodr.in).']
 ];
 
 export default function Faq() {

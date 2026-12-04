@@ -9,6 +9,7 @@ import News from './components/News';
 import Callback from './components/Callback';
 import Faq, { FAQS } from './components/Faq';
 import Footer from './components/Footer';
+import LeadPopup from './components/LeadPopup';
 
 const faqSchema = {
   '@context': 'https://schema.org',
@@ -39,6 +40,7 @@ export default function App() {
         <Faq />
       </main>
       <Footer />
+      <LeadPopup />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
     </>
   );
