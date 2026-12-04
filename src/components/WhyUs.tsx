@@ -24,7 +24,7 @@ export default function WhyUs() {
         <span className="label" style={{ marginBottom: 28 }}><span className="seed" /> 02 — Why open through us</span>
         <div className="manifesto" style={{ marginTop: 28 }}>
           <ScrollReveal effect="fade" mode="scrub" baseOpacity={0.16} enableBlur={false} baseRotation={0} highlightColor="#D9B675" textClassName="">
-            Same Angel One account. Same pricing. The difference is a person in Delhi who picks up the phone.
+            Same Angel One account. Same pricing. The difference is a real person in Delhi who answers when you’re stuck.
           </ScrollReveal>
         </div>
         <div className="why-grid">

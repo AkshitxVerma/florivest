@@ -51,7 +51,7 @@ async function api(req: IncomingMessage, res: ServerResponse, path: string) {
     if (path === '/api/lead') {
       if (req.method !== 'POST') return json(res, 405, { error: 'Method not allowed' });
       const ip = String(req.headers['x-real-ip'] ?? req.socket.remoteAddress ?? '');
-      if (limited(ip)) return json(res, 429, { error: 'Too many requests. Please call or WhatsApp us instead.' });
+      if (limited(ip)) return json(res, 429, { error: 'Too many requests. Please message us on WhatsApp instead.' });
       let body: unknown;
       try { body = JSON.parse(await readBody(req)); } catch { return json(res, 400, { error: 'Bad request' }); }
       const v = validateLead(body);
@@ -62,7 +62,7 @@ async function api(req: IncomingMessage, res: ServerResponse, path: string) {
     return json(res, 404, { error: 'Not found' });
   } catch (e) {
     console.error(new Date().toISOString(), path, e);
-    return json(res, 502, { error: 'Something went wrong. Please call or WhatsApp us instead.' });
+    return json(res, 502, { error: 'Something went wrong. Please message us on WhatsApp instead.' });
   }
 }
 

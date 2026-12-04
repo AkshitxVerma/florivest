@@ -471,3 +471,17 @@ h1, h2, h3 { font-weight: 500; text-wrap: balance; letter-spacing: -0.03em; line
   .svc-in, .svc.big .svc-in { padding: 24px; }
 }
 @media (max-width: 860px) { .plate { bottom: -4%; } .hero-art { margin-bottom: 24px; } }
+
+/* ── Callback popup ─────────────────────────────────────────────── */
+.popup { position: fixed; inset: 0; z-index: 90; display: grid; place-items: center; padding: 20px; background: rgba(8, 26, 21, .62); backdrop-filter: blur(6px); animation: popFade .3s var(--ease) both; overflow-y: auto; }
+.popup-card { width: min(460px, 100%); max-height: calc(100dvh - 40px); overflow-y: auto; animation: popRise .45s var(--ease) both; }
+.popup-card h3 { font-family: var(--serif); font-weight: 500; font-size: clamp(24px, 3vw, 30px); padding-right: 36px; line-height: 1.15; }
+.popup-kicker { font-size: 12px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--moss); margin-bottom: -8px; }
+.popup-close { position: absolute; top: 14px; right: 14px; width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center; background: transparent; border: 1px solid var(--line); color: var(--ink); cursor: pointer; transition: background .2s, transform .2s; }
+.popup-close:hover { background: var(--line); transform: rotate(90deg); }
+.popup-close svg { width: 18px; height: 18px; }
+.form-fine a { color: var(--moss); font-weight: 600; display: inline-flex; align-items: center; gap: 4px; }
+.form-fine a svg { width: 14px; height: 14px; }
+@keyframes popFade { from { opacity: 0 } }
+@keyframes popRise { from { opacity: 0; transform: translateY(24px) scale(.98) } }
+@media (prefers-reduced-motion: reduce) { .popup, .popup-card { animation: none; } }
