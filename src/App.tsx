@@ -7,15 +7,10 @@ import WhyUs from './components/WhyUs';
 import Sip from './components/Sip';
 import News from './components/News';
 import Callback from './components/Callback';
-import Faq, { FAQS } from './components/Faq';
+import Faq from './components/Faq';
 import Footer from './components/Footer';
 import LeadPopup from './components/LeadPopup';
 
-const faqSchema = {
-  '@context': 'https://schema.org',
-  '@type': 'FAQPage',
-  mainEntity: FAQS.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } }))
-};
 
 export default function App() {
   const [interest, setInterest] = useState('');
@@ -41,7 +36,6 @@ export default function App() {
       </main>
       <Footer />
       <LeadPopup />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
     </>
   );
 }

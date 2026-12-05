@@ -13,10 +13,12 @@ const PORT = Number(process.env.PORT ?? 3000);
 const HOST = process.env.HOST ?? '127.0.0.1';
 const DIST = resolve('dist');
 
+const NOT_FOUND = `<!doctype html><html lang="en-IN"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Page not found | Florivest</title><style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#12322A;color:#F3EFE4;font:18px/1.6 system-ui,sans-serif;text-align:center;padding:24px}a{color:#D9B675}</style></head><body><div><h1>Page not found</h1><p>This page doesn’t exist. <a href="/">Go to the Florivest home page</a>.</p></div></body></html>`;
+
 const TYPES: Record<string, string> = {
   '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8',
   '.svg': 'image/svg+xml', '.png': 'image/png', '.jpg': 'image/jpeg', '.webp': 'image/webp', '.ico': 'image/x-icon',
-  '.json': 'application/json', '.txt': 'text/plain; charset=utf-8', '.xml': 'application/xml', '.woff2': 'font/woff2'
+  '.json': 'application/json', '.txt': 'text/plain; charset=utf-8', '.xml': 'application/xml; charset=utf-8', '.woff2': 'font/woff2'
 };
 
 function json(res: ServerResponse, status: number, body: unknown, cache = 'no-store') {
@@ -72,7 +74,9 @@ async function file(res: ServerResponse, path: string, method: string) {
   try {
     if ((await stat(p)).isDirectory()) p = join(p, 'index.html');
   } catch {
-    p = join(DIST, 'index.html'); // single-page site: unknown paths get the home page
+    // One-page site: anything else is a real 404, so search engines don't index duplicate copies.
+    res.writeHead(404, { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'public, max-age=300' });
+    return res.end(method === 'HEAD' ? undefined : NOT_FOUND);
   }
   try {
     const data = await readFile(p);

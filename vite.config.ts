@@ -1,5 +1,6 @@
 import { defineConfig, loadEnv, type Plugin } from 'vite'
 import react from '@vitejs/plugin-react'
+import seo from './seo/plugin.ts'
 import { getTicker } from './server/market.ts'
 import { getNews } from './server/news.ts'
 import { saveLead, validateLead } from './server/lead.ts'
@@ -38,5 +39,5 @@ function devApi(): Plugin {
 export default defineConfig(({ mode, isSsrBuild }) => {
   // Make LEAD_WEBHOOK_URL / LEAD_WEBHOOK_SECRET from .env.local available to the dev API
   for (const [k, v] of Object.entries(loadEnv(mode, process.cwd(), 'LEAD_'))) process.env[k] ??= v
-  return { plugins: [react(), devApi()], build: isSsrBuild ? { copyPublicDir: false } : {} }
+  return { plugins: [react(), devApi(), seo()], build: isSsrBuild ? { copyPublicDir: false } : {} }
 })

@@ -39,7 +39,7 @@ export default function Hero() {
         <div className="hero-grid">
           <div className="hero-copy">
             <FadeContent trigger="mount" duration={0.8} delay={0.1}>
-              <span className="label"><span className="seed" /> Authorized Person of Angel One Limited · New Delhi</span>
+              <span className="label"><span className="seed" /> Authorized Person of Angel One Limited · Dwarka, New Delhi</span>
             </FadeContent>
             <h1 id="hero-title" aria-label="Open your Demat account with a desk you can visit.">
               <span className="l1" aria-hidden="true">
