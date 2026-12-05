@@ -2,10 +2,11 @@
  * Florivest — callback requests → Google Sheet
  *
  * Paste this into Extensions → Apps Script of your Google Sheet,
- * set SECRET below to the same value as LEAD_WEBHOOK_SECRET on the website,
- * then Deploy → New deployment → Web app (Execute as: Me, Who has access: Anyone).
+ * optionally set SECRET to the same value as LEAD_WEBHOOK_SECRET on the website
+ * (leave it empty to rely on the private Web app URL alone), then Deploy → New deployment → Web app (Execute as: Me, Who has access: Anyone).
  */
-const SECRET = 'PASTE_LEAD_WEBHOOK_SECRET_HERE'; // same value as LEAD_WEBHOOK_SECRET in .env.local
+const SECRET = ''; // optional: same value as LEAD_WEBHOOK_SECRET in .env.local
+const SHEET_ID = '15uCM62IB791YxJGEcU4IuU71KLyKzX3TsBLcSJ4vVDY'; // the Florivest callbacks spreadsheet
 const SHEET_NAME = 'Callback requests';
 const NOTIFY_EMAIL = ''; // optional: your email, to get an alert for each new request
 
@@ -14,7 +15,7 @@ const HEADERS = ['Received (IST)', 'Name', 'Phone', 'Interested in', 'Consent', 
 function doPost(e) {
   try {
     const data = JSON.parse(e.postData.contents);
-    if (data.secret !== SECRET) return reply({ ok: false, error: 'unauthorised' });
+    if (SECRET && data.secret !== SECRET) return reply({ ok: false, error: 'unauthorised' });
 
     const lock = LockService.getScriptLock();
     lock.waitLock(10000);
@@ -45,7 +46,7 @@ function doPost(e) {
 }
 
 function getSheet() {
-  const ss = SpreadsheetApp.getActiveSpreadsheet();
+  const ss = (SHEET_ID ? SpreadsheetApp.openById(SHEET_ID) : SpreadsheetApp.getActiveSpreadsheet());
   let sheet = ss.getSheetByName(SHEET_NAME);
   if (!sheet) {
     sheet = ss.insertSheet(SHEET_NAME);
