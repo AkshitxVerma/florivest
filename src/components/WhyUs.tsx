@@ -4,7 +4,7 @@ import { site } from '../config';
 import { Arrow } from './Icons';
 
 const POINTS = [
-  ['A desk in Delhi', 'Walk in or call. You talk to the same person every time, not a ticket queue.'],
+  ['A desk in Delhi', 'Walk in or message us on WhatsApp. You talk to the same person every time, not a ticket queue.'],
   ['KYC and onboarding help', 'Documents, e-sign, bank linking, the in-person verification step — we make sure your account doesn’t get stuck halfway.'],
   ['Answers to platform doubts', 'Placing an order, adding funds, reading a contract note, starting a SIP, applying for an IPO. Ask us anything about how the app works.'],
   ['Your money stays with Angel One', 'Funds and securities only ever move between you and Angel One Limited. We never collect cash, cheques or shares.']
