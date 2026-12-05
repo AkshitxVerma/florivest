@@ -15,27 +15,24 @@
 | Structured data: LocalBusiness + FinancialService, WebSite, FAQPage | Live |
 | `sitemap.xml`, `robots.txt` (all search and AI crawlers allowed), `llms.txt` (summary for AI assistants) | Live |
 | HTTPS, `florivest.com` → `www` redirect, gzip, HSTS, real 404 pages | Live |
-| Google Search Console: verified (bluegenix03), sitemap submitted, homepage indexing requested | Done 5 Dec 2026 |
-| Bing Webmaster Tools: verified (bluegenix03 via Google sign-in), sitemap + homepage submitted | Done 5 Dec 2026 |
+| Google Search Console: verified (florivestt@gmail.com), sitemap submitted | Done 5 Dec 2026 |
+| Bing Webmaster Tools: verified (florivestt@gmail.com via Google sign-in), sitemap submitted | Done 5 Dec 2026 |
+| Google Business Profile "Florivest" created (florivestt@gmail.com): Stock broker, Mon–Sat 9:30–18:30, services, WhatsApp, description | Created, **needs verification** |
+| Callback leads → Google Sheet "Florivest callbacks" (florivestt@gmail.com) | Live, tested |
 | IndexNow ping (reaches Bing, Yahoo, DuckDuckGo, Yandex, Seznam, Naver) | Done |
 
-**Don't delete** `public/googlef37825f8e47c8142.html`, `public/BingSiteAuth.xml` or the `msvalidate.01` meta tag in `index.html`. They keep Google and Bing verified.
+**Don't delete** `public/google7514a38529552bae.html`, `public/BingSiteAuth.xml` or the `msvalidate.01` meta tag in `index.html`. They keep Google and Bing verified.
 
 ---
 
 ## Week 1: the steps that matter most (only you can do these)
 
 ### 1. Google Business Profile (the biggest factor for "near me" searches)
-1. Go to **business.google.com** while signed in as bluegenix03 and choose **Add business**.
-2. Name: **Florivest (MEKB) – Angel One Authorized Person**. Don't stuff keywords into the name; Google suspends listings for it.
-3. Category: **Financial institution** (main), plus **Stock broker** and **Investment service** if offered.
-4. Address: your Dwarka Sector 27 office (near Yashobhoomi). Turn on "I deliver goods and services to customers" and add Dwarka, Delhi and Gurugram.
-5. Phone: +91 78277 64515. Website: `https://www.florivest.com/`. Hours: Mon–Sat, 9:30–18:30.
-6. Verify (postcard, phone or video, whichever Google offers). Video verification needs footage of the signboard, the office and proof that you work there.
-7. After it's verified:
+The profile **Florivest** already exists in **business.google.com** (signed in as florivestt@gmail.com): category Stock broker, address Sector 27 Dwarka near Yashobhoomi, pincode 110077, hours Mon–Sat 9:30–18:30, website, WhatsApp link, services and description are filled in. No phone number is listed, so there's no Call button.
+1. **Verify it:** open the profile and choose **Get verified** (phone/SMS code or a video of the signboard, the office and proof that you work there, whichever Google offers). Nothing shows on Maps until this is done.
+2. Check that the map pin sits on your office and that 110077 is the right pincode.
+3. After it's verified:
    - Add 10+ real photos (signboard, desk, team, office from outside).
-   - Write the description using words from the website.
-   - Add services: "Demat account opening", "KYC help", "Mutual fund SIP setup", "IPO application help".
    - Add the website's FAQs as Q&A.
    - Post one update a week (see the content ideas below).
 
@@ -53,7 +50,7 @@ List the business with **exactly** the same name, address and phone on all of th
 When the social profiles are live, send me their links. I'll add them to the website's structured data (`sameAs`) so Google and AI assistants connect them to the business.
 
 ### 4. Bing Webmaster Tools — done
-Signed in at **bing.com/webmasters** with bluegenix03 (Sign in with Google). Check it monthly alongside Search Console.
+Signed in at **bing.com/webmasters** with florivestt@gmail.com (Sign in with Google). Check it monthly alongside Search Console.
 
 ### 5. Send me the remaining details
 - AP registration number (shown on the website and in the structured data, which builds trust)
