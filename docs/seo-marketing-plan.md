@@ -16,9 +16,10 @@
 | `sitemap.xml`, `robots.txt` (all search and AI crawlers allowed), `llms.txt` (summary for AI assistants) | Live |
 | HTTPS, `florivest.com` → `www` redirect, gzip, HSTS, real 404 pages | Live |
 | Google Search Console: verified (bluegenix03), sitemap submitted, homepage indexing requested | Done 5 Dec 2026 |
+| Bing Webmaster Tools: verified (bluegenix03 via Google sign-in), sitemap + homepage submitted | Done 5 Dec 2026 |
 | IndexNow ping (reaches Bing, Yahoo, DuckDuckGo, Yandex, Seznam, Naver) | Done |
 
-**Don't delete** `public/googlef37825f8e47c8142.html`. It keeps Search Console verified.
+**Don't delete** `public/googlef37825f8e47c8142.html`, `public/BingSiteAuth.xml` or the `msvalidate.01` meta tag in `index.html`. They keep Google and Bing verified.
 
 ---
 
@@ -51,8 +52,8 @@ List the business with **exactly** the same name, address and phone on all of th
 
 When the social profiles are live, send me their links. I'll add them to the website's structured data (`sameAs`) so Google and AI assistants connect them to the business.
 
-### 4. Bing Webmaster Tools
-Go to **bing.com/webmasters**, sign in and choose **Import from Google Search Console**. It copies the verified site and sitemap in one click. Bing also powers Yahoo, DuckDuckGo, ChatGPT search and Copilot, so it matters for AI search too.
+### 4. Bing Webmaster Tools — done
+Signed in at **bing.com/webmasters** with bluegenix03 (Sign in with Google). Check it monthly alongside Search Console.
 
 ### 5. Send me the remaining details
 - AP registration number (shown on the website and in the structured data, which builds trust)
