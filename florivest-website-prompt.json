@@ -53,7 +53,7 @@
       "app_icon_og_image": "png/app-icon-512.png",
       "rules": "Keep clear space equal to the wordmark x-height. Minimum horizontal logo width 120px, mark alone 24px. Never stretch, recolour, rotate or place on low contrast."
     },
-    "voice": "Calm, plain, confident. Short sentences. Brand line: 'Patient money grows.' No hype, no urgency tricks, no promises about returns."
+    "voice": "Calm, plain, confident. Short sentences. Brand line: 'Every seed counts.' No hype, no urgency tricks, no promises about returns."
   },
 
   "design_direction": {
@@ -112,7 +112,7 @@
       "headline_options": [
         "Start your investing journey with a desk you can actually visit.",
         "Open your Demat account. Get a real person in Delhi to help.",
-        "Patient money grows. Start it the right way."
+        "Every seed counts. Start it the right way."
       ],
       "subheadline": "Free Demat account with Angel One, set up with personal help on KYC, the app and your first steps.",
       "primary_cta": {

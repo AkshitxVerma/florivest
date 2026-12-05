@@ -10,7 +10,7 @@ export default function Footer() {
           <div className="footer-top">
             <div className="footer-brand">
               <img src="/brand/logo-stacked-reversed.svg" alt="Florivest" width={150} />
-              <p>Patient money grows.</p>
+              <p>Every seed counts.</p>
             </div>
             <div className="footer-cols">
               <div>
