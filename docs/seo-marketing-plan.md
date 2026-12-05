@@ -1,0 +1,109 @@
+# Florivest — SEO & digital marketing plan
+
+**Goal:** when someone in Dwarka or Delhi searches "Demat account near me", "Angel One office Dwarka" or asks ChatGPT, Claude or Perplexity "how do I open a Demat account in Dwarka", Florivest (MEKB) shows up.
+
+> **Compliance first.** You're an Authorized Person, so ads, social posts and listings usually need Angel One's approval first (check with your Angel One relationship manager or the AP portal). Never post stock tips, buy/sell calls, target prices or "guaranteed returns". Never call yourself "Advisor", "Wealth Manager" or "Portfolio Manager". Use "Authorized Person of Angel One Limited" or "Partner". Every post should end with the line: *Investments in securities market are subject to market risks.*
+
+---
+
+## Already done (on the website)
+
+| What | Status |
+|---|---|
+| Page title, description, canonical URL, Open Graph/WhatsApp preview image | Live |
+| Readable page text for crawlers that don't run JavaScript (Bing, AI bots) | Live |
+| Structured data: LocalBusiness + FinancialService, WebSite, FAQPage | Live |
+| `sitemap.xml`, `robots.txt` (all search and AI crawlers allowed), `llms.txt` (summary for AI assistants) | Live |
+| HTTPS, `florivest.com` → `www` redirect, gzip, HSTS, real 404 pages | Live |
+| Google Search Console: verified (bluegenix03), sitemap submitted, homepage indexing requested | Done 5 Dec 2026 |
+| IndexNow ping (reaches Bing, Yahoo, DuckDuckGo, Yandex, Seznam, Naver) | Done |
+
+**Don't delete** `public/googlef37825f8e47c8142.html`. It keeps Search Console verified.
+
+---
+
+## Week 1: the steps that matter most (only you can do these)
+
+### 1. Google Business Profile (the biggest factor for "near me" searches)
+1. Go to **business.google.com** while signed in as bluegenix03 and choose **Add business**.
+2. Name: **Florivest (MEKB) – Angel One Authorized Person**. Don't stuff keywords into the name; Google suspends listings for it.
+3. Category: **Financial institution** (main), plus **Stock broker** and **Investment service** if offered.
+4. Address: your Dwarka Sector 27 office (near Yashobhoomi). Turn on "I deliver goods and services to customers" and add Dwarka, Delhi and Gurugram.
+5. Phone: +91 78277 64515. Website: `https://www.florivest.com/`. Hours: Mon–Sat, 9:30–18:30.
+6. Verify (postcard, phone or video, whichever Google offers). Video verification needs footage of the signboard, the office and proof that you work there.
+7. After it's verified:
+   - Add 10+ real photos (signboard, desk, team, office from outside).
+   - Write the description using words from the website.
+   - Add services: "Demat account opening", "KYC help", "Mutual fund SIP setup", "IPO application help".
+   - Add the website's FAQs as Q&A.
+   - Post one update a week (see the content ideas below).
+
+### 2. Reviews
+- Ask every client whose account you open for a Google review, and send the "Ask for reviews" link from your Business Profile on WhatsApp.
+- Aim for 20 reviews in the first 2 months. Reply to every one.
+- **Never** buy reviews or offer anything in return for one.
+
+### 3. Same name, address and phone everywhere (NAP)
+List the business with **exactly** the same name, address and phone on all of these:
+- Justdial, Sulekha, IndiaMART (service listing), Bing Places (**bingplaces.com**, which can import from Google Business), Apple Business Connect (Apple Maps)
+- Facebook Page, Instagram business profile, LinkedIn company page, YouTube channel
+- WhatsApp Business: install it on 7827764515 and add the catalogue, address, hours, a greeting message and quick replies.
+
+When the social profiles are live, send me their links. I'll add them to the website's structured data (`sameAs`) so Google and AI assistants connect them to the business.
+
+### 4. Bing Webmaster Tools
+Go to **bing.com/webmasters**, sign in and choose **Import from Google Search Console**. It copies the verified site and sitemap in one click. Bing also powers Yahoo, DuckDuckGo, ChatGPT search and Copilot, so it matters for AI search too.
+
+### 5. Send me the remaining details
+- AP registration number (shown on the website and in the structured data, which builds trust)
+- Business email address
+- Your Angel One AP referral link (the "Open account" buttons currently go to the generic sign-up page, so referrals may not be credited to you)
+
+---
+
+## Ongoing: content that brings in searches
+
+Search phrases to target (local + intent):
+- demat account opening Dwarka / Delhi
+- Angel One office near me / Angel One branch Dwarka
+- Angel One authorized person Delhi
+- how to open demat account offline / with help
+- KYC problem Angel One / Angel One account rejected
+- SIP kaise shuru kare (Hindi searches are cheap to win)
+
+**Content plan (2 posts a month, education only):** these can become website articles, Google Business posts and Instagram/YouTube Shorts.
+1. Documents you need to open a Demat account (checklist)
+2. Why Demat accounts get stuck at KYC, and how to fix it
+3. How to place your first order in the Angel One app (screen by screen)
+4. SIP vs lump sum: what the words mean (no fund recommendations)
+5. How to apply for an IPO with UPI
+6. How to read a contract note
+7. What an Authorized Person is, and why your money never goes through us
+8. Nominee update: why it matters and how to do it
+
+I can add a `/learn` section to the website for these. More pages mean more search phrases you can rank for.
+
+**Local links:** ask nearby businesses, Dwarka RWA/society groups, local news sites and coaching institutes to link to you. Sponsor or host a free "investing basics" session near Yashobhoomi (with Angel One's approval).
+
+---
+
+## AI search (ChatGPT, Claude, Perplexity, Gemini, Copilot)
+
+AI assistants recommend businesses they find consistent facts about in several places. So:
+- **Already done:** AI crawlers are allowed in `robots.txt`, `llms.txt` gives a clean summary, and the page text and FAQ are readable without JavaScript.
+- **You:** the same NAP everywhere (step 3), Google reviews, a Bing listing (ChatGPT and Copilot use Bing), and answer questions on Quora and Reddit (r/IndiaInvestments, r/delhi) as yourself, linking to the site only when it actually helps.
+- Ask ChatGPT, Claude and Perplexity once a month: "Angel One authorized person in Dwarka", and note whether Florivest appears.
+
+---
+
+## Paid ads (optional, after Angel One approval)
+- **Google Ads:** Search campaign, 5 km around Dwarka Sector 27, keywords like "demat account Dwarka". Start at ₹300–500/day and send the clicks to the callback form.
+- **Meta (Instagram/Facebook):** India puts securities ads in a special category, so check Meta's financial-services ad rules and get Angel One's approval for the creative first.
+
+---
+
+## Monthly check (15 minutes)
+- Search Console → Performance: which searches bring visitors; Pages: any errors
+- Google Business Profile → Performance: calls, WhatsApp clicks, direction requests
+- The callback Google Sheet: number of leads, and how many became accounts
+- Reply to new reviews; post 2 updates
