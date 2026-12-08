@@ -19,6 +19,8 @@
 | Bing Webmaster Tools: verified (florivestt@gmail.com via Google sign-in), sitemap submitted | Done 5 Dec 2026 |
 | Google Business Profile "Florivest" created (florivestt@gmail.com): Stock broker, Mon–Sat 9:30–18:30, services, WhatsApp, description | Created, **needs verification** |
 | Callback leads → Google Sheet "Florivest callbacks" (florivestt@gmail.com) | Live, tested |
+| Disclaimer popup on arrival; "Open account" buttons use the MEKB referral link | Live 8 Dec 2026 |
+| 5 guide pages at `/learn/` (account opening, documents, KYC problems, IPO with UPI, what an AP is) with Article, FAQ and breadcrumb structured data | Live 8 Dec 2026 |
 | IndexNow ping (reaches Bing, Yahoo, DuckDuckGo, Yandex, Seznam, Naver) | Done |
 
 **Don't delete** `public/google7514a38529552bae.html`, `public/BingSiteAuth.xml` or the `msvalidate.01` meta tag in `index.html`. They keep Google and Bing verified.
@@ -55,7 +57,6 @@ Signed in at **bing.com/webmasters** with florivestt@gmail.com (Sign in with Goo
 ### 5. Send me the remaining details
 - AP registration number (shown on the website and in the structured data, which builds trust)
 - Business email address
-- Your Angel One AP referral link (the "Open account" buttons currently go to the generic sign-up page, so referrals may not be credited to you)
 
 ---
 

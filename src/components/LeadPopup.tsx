@@ -1,11 +1,12 @@
 import { useEffect, useRef, useState } from 'react';
 import CallbackForm, { LEAD_SENT_KEY } from './CallbackForm';
 import { Close } from './Icons';
+import { DISCLAIMER_KEY } from './Disclaimer';
 
-// Shows the callback form once per visit, after the visitor has spent ~40 seconds
-// on the page (counted only while the tab is visible) AND scrolled past the hero.
+// Shows the callback form once per visit, ~12 seconds after the visitor accepts the
+// disclaimer (counted only while the tab is visible).
 // Never shown again in the same browser session after closing, or for 30 days after sending.
-const DELAY_MS = 40_000;
+const DELAY_MS = 12_000;
 const DISMISS_KEY = 'fv_popup_closed';
 
 function suppressed() {
@@ -29,9 +30,12 @@ export default function LeadPopup() {
     let last = Date.now();
     const tick = setInterval(() => {
       const now = Date.now();
-      if (document.visibilityState === 'visible') visibleMs += now - last;
+      // The clock starts only once the disclaimer has been accepted.
+      let accepted = false;
+      try { accepted = !!sessionStorage.getItem(DISCLAIMER_KEY); } catch { accepted = true; }
+      if (accepted && document.visibilityState === 'visible') visibleMs += now - last;
       last = now;
-      if (visibleMs < (location.search.includes('popup=test') ? 2000 : DELAY_MS) || window.scrollY < window.innerHeight * 0.9) return;
+      if (visibleMs < (location.search.includes('popup=test') ? 2000 : DELAY_MS)) return;
       // Don't interrupt someone already at the form or using the mobile menu.
       const cb = document.getElementById('callback')?.getBoundingClientRect();
       const atForm = cb && cb.top < window.innerHeight && cb.bottom > 0;
