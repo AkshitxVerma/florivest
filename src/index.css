@@ -486,12 +486,27 @@ h1, h2, h3 { font-weight: 500; text-wrap: balance; letter-spacing: -0.03em; line
 @keyframes popRise { from { opacity: 0; transform: translateY(24px) scale(.98) } }
 @media (prefers-reduced-motion: reduce) { .popup, .popup-card { animation: none; } }
 
-/* ── Disclaimer popup (shown on arrival) ─────────────────────────── */
+/* ── Disclaimer popup: SEBI derivatives risk disclosure (shown on arrival) ── */
 .disclaimer { z-index: 95; }
-.disclaimer .popup-card { width: min(520px, 100%); }
-.disclaimer h3 { padding-right: 0; }
-.disclaimer .popup-kicker { display: flex; align-items: center; gap: 8px; margin-bottom: 0; }
-.disclaimer .popup-kicker svg { width: 16px; height: 16px; }
-.dis-body { display: grid; gap: 10px; font-size: 14.5px; line-height: 1.55; color: var(--mute); }
-.dis-body strong { color: var(--ink); }
-.dis-ok { width: 100%; justify-content: center; }
+.dis-card { position: relative; width: min(600px, 100%); max-height: calc(100dvh - 40px); overflow-y: auto; background: var(--forest-deep); color: var(--paper); border: 1px solid var(--on-forest-line); border-radius: 24px; padding: 28px clamp(22px, 3.4vw, 36px) clamp(22px, 3vw, 30px); display: grid; gap: 14px; box-shadow: 0 40px 80px -30px rgba(0,0,0,.6); animation: popRise .45s var(--ease) both; }
+.dis-handle { justify-self: center; width: 44px; height: 4px; border-radius: 4px; background: var(--on-forest-line); margin: -12px 0 4px; }
+.dis-card h3 { font-family: var(--sans); font-weight: 700; font-size: clamp(21px, 2.6vw, 26px); letter-spacing: -0.01em; line-height: 1.2; }
+.dis-sub { color: var(--on-forest-mute); font-size: 16px; line-height: 1.5; }
+.dis-box { border: 1px solid var(--on-forest-line); border-radius: 14px; padding: 20px clamp(16px, 2.6vw, 26px) 8px; margin-top: 6px; }
+.dis-box-title { color: var(--on-forest-mute); font-size: 15.5px; margin-bottom: 14px; }
+.dis-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 16px; padding-bottom: 14px; }
+.dis-list li { display: grid; grid-template-columns: 34px 1fr; gap: 14px; align-items: start; font-size: 15.5px; line-height: 1.45; }
+.dis-num { width: 34px; height: 34px; border-radius: 50%; display: grid; place-items: center; background: rgba(243,239,228,.07); color: var(--paper); font-size: 14px; font-weight: 600; }
+.dis-fine { color: var(--on-forest-mute); font-size: 12px; line-height: 1.5; }
+.dis-ok { width: 100%; padding: 16px; border: 0; border-radius: 10px; background: var(--brass); color: var(--forest-deep); font: 700 17px/1 var(--sans); letter-spacing: .06em; text-transform: uppercase; cursor: pointer; transition: background .2s; }
+.dis-ok:hover { background: var(--brass-light); }
+.dis-ok { position: sticky; bottom: 0; box-shadow: 0 -18px 18px 6px var(--forest-deep); }
+.dis-ok:focus-visible { outline: 3px solid var(--brass-light); outline-offset: 3px; }
+@media (max-width: 600px) {
+  .disclaimer { place-items: end center; padding: 0; }
+  .dis-card { border-radius: 22px 22px 0 0; max-height: 94dvh; border-bottom: 0; gap: 12px; padding-bottom: calc(16px + env(safe-area-inset-bottom)); }
+  .dis-sub { font-size: 15px; }
+  .dis-list { gap: 12px; }
+  .dis-list li { font-size: 15px; }
+}
+@media (prefers-reduced-motion: reduce) { .dis-card { animation: none; } }
