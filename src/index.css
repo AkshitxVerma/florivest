@@ -485,3 +485,13 @@ h1, h2, h3 { font-weight: 500; text-wrap: balance; letter-spacing: -0.03em; line
 @keyframes popFade { from { opacity: 0 } }
 @keyframes popRise { from { opacity: 0; transform: translateY(24px) scale(.98) } }
 @media (prefers-reduced-motion: reduce) { .popup, .popup-card { animation: none; } }
+
+/* ── Disclaimer popup (shown on arrival) ─────────────────────────── */
+.disclaimer { z-index: 95; }
+.disclaimer .popup-card { width: min(520px, 100%); }
+.disclaimer h3 { padding-right: 0; }
+.disclaimer .popup-kicker { display: flex; align-items: center; gap: 8px; margin-bottom: 0; }
+.disclaimer .popup-kicker svg { width: 16px; height: 16px; }
+.dis-body { display: grid; gap: 10px; font-size: 14.5px; line-height: 1.55; color: var(--mute); }
+.dis-body strong { color: var(--ink); }
+.dis-ok { width: 100%; justify-content: center; }

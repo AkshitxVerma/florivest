@@ -10,6 +10,7 @@ import Callback from './components/Callback';
 import Faq from './components/Faq';
 import Footer from './components/Footer';
 import LeadPopup from './components/LeadPopup';
+import Disclaimer from './components/Disclaimer';
 
 
 export default function App() {
@@ -36,6 +37,7 @@ export default function App() {
       </main>
       <Footer />
       <LeadPopup />
+      <Disclaimer />
     </>
   );
 }

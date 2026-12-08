@@ -5,7 +5,7 @@
 
 export const site = {
   brand: 'Florivest',
-  partnerLink: 'https://www.angelone.in/open-demat-account', // [ADD your Angel One partner/referral link]
+  partnerLink: 'https://angel-one.onelink.me/Wjgr/jg5ojyqa', // MEKB referral link (web: sign-up with referrer MEKB; phones: Angel One app)
   apName: 'MEKB',
   apRegistration: '[ADD NSE / BSE / MCX AP registration no.]',
   officeAddress: 'Dwarka Sector 27, near Yashobhoomi Convention Centre, New Delhi',

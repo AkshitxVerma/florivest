@@ -47,6 +47,7 @@ export default function Footer() {
                   <li><a href="#services">Services</a></li>
                   <li><a href="#sip">SIP calculator</a></li>
                   <li><a href="#news">Market news</a></li>
+                  <li><a href="/learn/">Demat account guides</a></li>
                   <li><a href="#callback">Request a callback</a></li>
                   <li><a href={whatsappHref()} target="_blank" rel="noopener">Chat on WhatsApp</a></li>
                   <li><a href={site.partnerLink} target="_blank" rel="noopener">Open free Demat account</a></li>
