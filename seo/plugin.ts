@@ -47,6 +47,7 @@ function schema() {
       postalCode: '110077',
       addressCountry: 'IN'
     },
+    sameAs: [site.instagram, site.telegram],
     hasMap: 'https://www.google.com/maps/search/?api=1&query=Florivest+Sector+27+Dwarka+New+Delhi',
     priceRange: 'Free account opening help',
     currenciesAccepted: 'INR',
@@ -103,6 +104,8 @@ function llms() {
 - Location: ${site.officeAddress}
 - Hours: ${site.officeHours}
 - Contact: WhatsApp ${site.whatsappDisplay} (${whatsappHref().split('?')[0]}) or the callback form at ${URL_}#callback
+- Instagram: ${site.instagram}
+- Telegram channel: ${site.telegram}
 - Open an account: ${site.partnerLink}
 - Services: ${SERVICES.map(([n]) => n).join(', ')}
 - We do NOT give investment advice, stock tips or buy/sell recommendations, and never collect cash, cheques or securities — all funds go directly to Angel One.

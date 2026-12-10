@@ -13,6 +13,8 @@ export const site = {
   // Contact is WhatsApp + the callback form only (no direct calling).
   whatsappDisplay: '+91 78277 64515',
   whatsappNumber: '917827764515', // digits only, with 91
+  telegram: 'https://t.me/+cNyy50FcQNU2Mjg9',
+  instagram: 'https://www.instagram.com/florivestt/',
   email: '', // optional: shown only when filled in
   angelOne: {
     // Verify both against Angel One's current AP compliance kit before launch.
