@@ -1,5 +1,5 @@
 import { filled, site, whatsappHref } from '../config';
-import { Alert, Arrow, WhatsApp } from './Icons';
+import { Alert, Arrow, Instagram, Telegram, WhatsApp } from './Icons';
 
 export default function Footer() {
   const year = new Date().getFullYear();
@@ -11,6 +11,11 @@ export default function Footer() {
             <div className="footer-brand">
               <img src="/brand/logo-stacked-reversed.svg" alt="Florivest" width={150} />
               <p>Every seed counts.</p>
+              <div className="socials">
+                <a href={whatsappHref()} target="_blank" rel="noopener" aria-label="Florivest on WhatsApp" data-event="whatsapp_click"><WhatsApp /></a>
+                <a href={site.telegram} target="_blank" rel="noopener" aria-label="Florivest Telegram channel" data-event="telegram_click"><Telegram /></a>
+                <a href={site.instagram} target="_blank" rel="noopener" aria-label="Florivest on Instagram" data-event="instagram_click"><Instagram /></a>
+              </div>
             </div>
             <div className="footer-cols">
               <div>
@@ -50,6 +55,8 @@ export default function Footer() {
                   <li><a href="/learn/">Demat account guides</a></li>
                   <li><a href="#callback">Request a callback</a></li>
                   <li><a href={whatsappHref()} target="_blank" rel="noopener">Chat on WhatsApp</a></li>
+                  <li><a href={site.telegram} target="_blank" rel="noopener">Join our Telegram</a></li>
+                  <li><a href={site.instagram} target="_blank" rel="noopener">Follow on Instagram</a></li>
                   <li><a href={site.partnerLink} target="_blank" rel="noopener">Open free Demat account</a></li>
                 </ul>
               </div>
