@@ -68,7 +68,6 @@ export default function Header() {
           ))}
         </nav>
         <div className="header-cta">
-          <Socials className="hsoc" />
           <a className={`btn btn-sm ${pastHero ? 'btn-brass' : 'btn-ghost'}`} href={site.partnerLink} target="_blank" rel="noopener" data-event="cta_open_account_click">
             Open Free Demat Account
           </a>

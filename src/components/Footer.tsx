@@ -88,6 +88,10 @@ export default function Footer() {
         </div>
       </footer>
 
+      <div className="fsoc" aria-label="Follow Florivest">
+        <a href={site.instagram} target="_blank" rel="noopener" aria-label="Florivest on Instagram" data-event="instagram_click"><Instagram /><span className="tip">Follow on Instagram</span></a>
+        <a href={site.telegram} target="_blank" rel="noopener" aria-label="Florivest Telegram channel" data-event="telegram_click"><Telegram /><span className="tip">Join our Telegram</span></a>
+      </div>
       <a className="wa ping" href={whatsappHref()} target="_blank" rel="noopener" aria-label="Chat with Florivest on WhatsApp" data-event="whatsapp_click">
         <WhatsApp />
         <span className="tip">Chat with us</span>
