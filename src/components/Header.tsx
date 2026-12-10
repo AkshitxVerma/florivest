@@ -1,6 +1,14 @@
 import { useEffect, useLayoutEffect, useRef, useState } from 'react';
-import { site } from '../config';
-import { Arrow, Close, Menu } from './Icons';
+import { site, whatsappHref } from '../config';
+import { Arrow, Close, Instagram, Menu, Telegram, WhatsApp } from './Icons';
+
+const Socials = ({ className }: { className: string }) => (
+  <div className={className}>
+    <a href={whatsappHref()} target="_blank" rel="noopener" aria-label="Florivest on WhatsApp" data-event="whatsapp_click"><WhatsApp /></a>
+    <a href={site.telegram} target="_blank" rel="noopener" aria-label="Florivest Telegram channel" data-event="telegram_click"><Telegram /></a>
+    <a href={site.instagram} target="_blank" rel="noopener" aria-label="Florivest on Instagram" data-event="instagram_click"><Instagram /></a>
+  </div>
+);
 
 const LINKS = [
   ['#services', 'Services'],
@@ -60,6 +68,7 @@ export default function Header() {
           ))}
         </nav>
         <div className="header-cta">
+          <Socials className="hsoc" />
           <a className={`btn btn-sm ${pastHero ? 'btn-brass' : 'btn-ghost'}`} href={site.partnerLink} target="_blank" rel="noopener" data-event="cta_open_account_click">
             Open Free Demat Account
           </a>
@@ -72,6 +81,7 @@ export default function Header() {
           <nav>
             {LINKS.map(([h, t]) => <a key={h} href={h} onClick={() => setMenu(false)}>{t}</a>)}
           </nav>
+          <Socials className="msoc" />
           <a className="btn btn-forest btn-lg" href={site.partnerLink} target="_blank" rel="noopener">Open Free Demat Account <Arrow /></a>
         </div>
       )}

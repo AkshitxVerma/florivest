@@ -152,6 +152,13 @@ h1, h2, h3 { font-weight: 500; text-wrap: balance; letter-spacing: -0.03em; line
   transition: left .35s var(--ease), width .35s var(--ease), opacity .25s; opacity: 0;
 }
 .header-cta { display: flex; align-items: center; gap: 10px; }
+.hsoc, .msoc { display: flex; gap: 6px; }
+.hsoc a { display: grid; place-items: center; width: 36px; height: 36px; border-radius: 50%; color: var(--paper); opacity: .85; transition: background .25s, color .25s, opacity .25s; }
+.hsoc a:hover, .hsoc a:focus-visible { background: var(--brass); color: var(--forest-deep); opacity: 1; }
+.hsoc svg { width: 18px; height: 18px; }
+.msoc { gap: 12px; margin-top: 32px; }
+.msoc a { display: grid; place-items: center; width: 48px; height: 48px; border-radius: 50%; border: 1px solid var(--line); color: var(--forest); }
+.msoc svg { width: 22px; height: 22px; }
 .burger { display: none; width: 44px; height: 44px; border-radius: 50%; border: 1px solid var(--on-forest-line); background: none; color: var(--paper); cursor: pointer; place-items: center; }
 .burger svg { width: 20px; height: 20px; }
 .mobile-menu {
@@ -411,6 +418,7 @@ h1, h2, h3 { font-weight: 500; text-wrap: balance; letter-spacing: -0.03em; line
 .mbar { display: none; }
 
 /* ── Responsive ──────────────────────────────────────────── */
+@media (min-width: 1081px) and (max-width: 1220px) { .hsoc { display: none; } }
 @media (max-width: 1080px) {
   .navpill { display: none; }
   .burger { display: grid; }
@@ -435,6 +443,8 @@ h1, h2, h3 { font-weight: 500; text-wrap: balance; letter-spacing: -0.03em; line
   .ticker-info { display: none; }
   .ticker-status .lbl { display: none; }
   .header-in { height: 64px; }
+  .hsoc { gap: 2px; }
+  .hsoc a { width: 34px; height: 34px; }
   .hero { margin-top: -64px; padding-top: 64px; }
   .logo img { height: 32px; }
   .hero h1 { font-size: clamp(40px, 11.5vw, 56px); }
