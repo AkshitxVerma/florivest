@@ -5,7 +5,7 @@
 
 export const site = {
   brand: 'Florivest',
-  partnerLink: 'https://angel-one.onelink.me/Wjgr/jg5ojyqa', // MEKB referral link (web: sign-up with referrer MEKB; phones: Angel One app)
+  partnerLink: 'https://a.aonelink.in/ANGOne/wesnmAL', // MEKB referral link (opens Angel One sign-up with referrer MEKB)
   apName: 'MEKB',
   apRegistration: '[ADD NSE / BSE / MCX AP registration no.]',
   officeAddress: 'Dwarka Sector 27, near Yashobhoomi Convention Centre, New Delhi',
