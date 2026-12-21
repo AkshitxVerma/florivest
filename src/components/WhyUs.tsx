@@ -30,7 +30,7 @@ export default function WhyUs() {
         <div className="why-grid">
           <FadeContent className="why-aside" duration={0.9}>
             <p>Opening online is quick — until a document is rejected or the verification step stalls. That’s where most people give up. We make sure you don’t.</p>
-            <a className="btn btn-brass" href={site.partnerLink} target="_blank" rel="noopener">Open Free Demat Account <Arrow /></a>
+            <a className="btn btn-brass btn-glow" href={site.partnerLink} target="_blank" rel="noopener">Open Free Demat Account <Arrow /></a>
           </FadeContent>
           <ol className="why-list">
             {POINTS.map(([t, d], i) => (

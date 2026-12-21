@@ -1,8 +1,16 @@
+import { useEffect, useState } from 'react';
 import { filled, site, whatsappHref } from '../config';
 import { Alert, Arrow, Instagram, Telegram, WhatsApp } from './Icons';
 
 export default function Footer() {
   const year = new Date().getFullYear();
+  const [pastHero, setPastHero] = useState(false);
+  useEffect(() => {
+    const on = () => setPastHero(window.scrollY > window.innerHeight * 0.75);
+    on();
+    window.addEventListener('scroll', on, { passive: true });
+    return () => window.removeEventListener('scroll', on);
+  }, []);
   return (
     <>
       <footer className="footer" id="disclosures">
@@ -88,7 +96,7 @@ export default function Footer() {
         </div>
       </footer>
 
-      <div className="fsoc" aria-label="Follow Florivest">
+      <div className={`fsoc ${pastHero ? '' : 'early'}`} aria-label="Follow Florivest">
         <a href={site.instagram} target="_blank" rel="noopener" aria-label="Florivest on Instagram" data-event="instagram_click"><Instagram /><span className="tip">Follow on Instagram</span></a>
         <a href={site.telegram} target="_blank" rel="noopener" aria-label="Florivest Telegram channel" data-event="telegram_click"><Telegram /><span className="tip">Join our Telegram</span></a>
       </div>
@@ -97,7 +105,7 @@ export default function Footer() {
         <span className="tip">Chat with us</span>
       </a>
       <div className="mbar">
-        <a className="btn btn-brass" href={site.partnerLink} target="_blank" rel="noopener">Open Free Demat Account <Arrow /></a>
+        <a className="btn btn-brass btn-glow" href={site.partnerLink} target="_blank" rel="noopener" data-event="cta_open_account_click">Open Free Demat Account <Arrow /></a>
         <a className="btn btn-ghost" href="#callback">Callback</a>
       </div>
     </>

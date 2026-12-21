@@ -68,7 +68,7 @@ export default function Header() {
           ))}
         </nav>
         <div className="header-cta">
-          <a className={`btn btn-sm ${pastHero ? 'btn-brass' : 'btn-ghost'}`} href={site.partnerLink} target="_blank" rel="noopener" data-event="cta_open_account_click">
+          <a className={`btn btn-sm btn-glow ${pastHero ? 'btn-brass' : 'btn-ghost'}`} href={site.partnerLink} target="_blank" rel="noopener" data-event="cta_open_account_click">
             Open Free Demat Account
           </a>
           <button className="burger" aria-label="Open menu" aria-expanded={menu} onClick={() => setMenu(true)}><Menu /></button>
@@ -81,7 +81,7 @@ export default function Header() {
             {LINKS.map(([h, t]) => <a key={h} href={h} onClick={() => setMenu(false)}>{t}</a>)}
           </nav>
           <Socials className="msoc" />
-          <a className="btn btn-forest btn-lg" href={site.partnerLink} target="_blank" rel="noopener">Open Free Demat Account <Arrow /></a>
+          <a className="btn btn-forest btn-lg btn-glow" href={site.partnerLink} target="_blank" rel="noopener">Open Free Demat Account <Arrow /></a>
         </div>
       )}
     </header>

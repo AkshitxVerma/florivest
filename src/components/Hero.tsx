@@ -57,7 +57,7 @@ export default function Hero() {
             <FadeContent trigger="mount" duration={0.9} delay={0.75}>
               <div className="hero-ctas">
                 <Magnet padding={40} magnetStrength={4}>
-                  <a className="btn btn-brass btn-lg" href={site.partnerLink} target="_blank" rel="noopener" data-event="cta_open_account_click">
+                  <a className="btn btn-brass btn-lg btn-glow" href={site.partnerLink} target="_blank" rel="noopener" data-event="cta_open_account_click">
                     Open Free Demat Account <Arrow />
                   </a>
                 </Magnet>
