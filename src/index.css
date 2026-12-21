@@ -534,7 +534,7 @@ h1, h2, h3 { font-weight: 500; text-wrap: balance; letter-spacing: -0.03em; line
 @media (prefers-reduced-motion: reduce) { .popup, .popup-card { animation: none; } }
 
 /* ── Disclaimer popup: SEBI derivatives risk disclosure (shown on arrival) ── */
-.disclaimer { z-index: 95; }
+.sebi-popup { z-index: 95; }
 .dis-card { position: relative; width: min(600px, 100%); max-height: calc(100dvh - 40px); overflow-y: auto; background: var(--forest-deep); color: var(--paper); border: 1px solid var(--on-forest-line); border-radius: 24px; padding: 28px clamp(22px, 3.4vw, 36px) clamp(22px, 3vw, 30px); display: grid; gap: 14px; box-shadow: 0 40px 80px -30px rgba(0,0,0,.6); animation: popRise .45s var(--ease) both; }
 .dis-handle { justify-self: center; width: 44px; height: 4px; border-radius: 4px; background: var(--on-forest-line); margin: -12px 0 4px; }
 .dis-card h3 { font-family: var(--sans); font-weight: 700; font-size: clamp(21px, 2.6vw, 26px); letter-spacing: -0.01em; line-height: 1.2; }
@@ -550,7 +550,7 @@ h1, h2, h3 { font-weight: 500; text-wrap: balance; letter-spacing: -0.03em; line
 .dis-ok { position: sticky; bottom: 0; box-shadow: 0 -18px 18px 6px var(--forest-deep); }
 .dis-ok:focus-visible { outline: 3px solid var(--brass-light); outline-offset: 3px; }
 @media (max-width: 600px) {
-  .disclaimer { place-items: end center; padding: 0; }
+  .sebi-popup { place-items: end center; padding: 0; }
   .dis-card { border-radius: 22px 22px 0 0; max-height: 94dvh; border-bottom: 0; gap: 12px; padding-bottom: calc(16px + env(safe-area-inset-bottom)); }
   .dis-sub { font-size: 15px; }
   .dis-list { gap: 12px; }

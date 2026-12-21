@@ -33,7 +33,7 @@ export default function Disclaimer() {
 
   if (!open) return null;
   return (
-    <div className="popup disclaimer">
+    <div className="popup sebi-popup">
       <div className="dis-card" role="alertdialog" aria-modal="true" aria-labelledby="dis-title" aria-describedby="dis-body">
         <span className="dis-handle" aria-hidden="true" />
         <h3 id="dis-title">Important Risk Disclosures from SEBI</h3>
