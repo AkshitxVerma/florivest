@@ -82,24 +82,28 @@ h1, h2, h3 { font-weight: 500; text-wrap: balance; letter-spacing: -0.03em; line
 .btn-sm { --h: 40px; padding: 0 16px; font-size: 14px; }
 .btn-lg { --h: 58px; padding: 0 30px; font-size: 16px; }
 
-/* Open Demat Account: soft glow + a light that runs around the edge */
+/* Open Demat Account: strong glow + a light that runs around the edge */
 @property --glow-a { syntax: '<angle>'; initial-value: 0deg; inherits: false; }
-.btn-glow { animation: btnGlow 2.8s ease-in-out infinite; }
+.btn-glow { overflow: visible; animation: btnGlow 2.4s ease-in-out infinite; }
+.btn-glow::before { border-radius: inherit; }
+.btn-brass.btn-glow::before { transform: scaleX(0); transform-origin: left; }
+.btn-brass.btn-glow:hover::before { transform: scaleX(1); }
 .btn-glow::after {
-  content: ''; position: absolute; inset: 0; z-index: 2; border-radius: inherit; padding: 2px; pointer-events: none;
-  background: conic-gradient(from var(--glow-a), transparent 0 62%, rgba(217,182,117,.9) 76%, #FFF4D9 84%, rgba(217,182,117,.9) 90%, transparent 100%);
+  content: ''; position: absolute; inset: -3px; z-index: 2; border-radius: inherit; padding: 3px; pointer-events: none;
+  background: conic-gradient(from var(--glow-a), transparent 0 55%, rgba(240,205,140,.95) 70%, #FFFBEF 80%, rgba(240,205,140,.95) 90%, transparent 100%);
   -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor;
   mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); mask-composite: exclude;
-  animation: btnOrbit 3.2s linear infinite;
+  filter: drop-shadow(0 0 6px rgba(255,236,190,.95)) drop-shadow(0 0 12px rgba(217,182,117,.8));
+  animation: btnOrbit 2.6s linear infinite;
 }
-.btn-glow:hover { transform: translateY(-2px); animation-duration: 1.4s; }
-.btn-glow:hover::after { animation-duration: 1.6s; }
+.btn-glow:hover { transform: translateY(-2px); animation-duration: 1.2s; }
+.btn-glow:hover::after { animation-duration: 1.3s; }
 @keyframes btnOrbit { to { --glow-a: 360deg; } }
 @keyframes btnGlow {
-  0%, 100% { box-shadow: 0 0 12px 0 rgba(217,182,117,.28), 0 0 0 0 rgba(217,182,117,0); }
-  50% { box-shadow: 0 0 26px 3px rgba(217,182,117,.55), 0 0 0 4px rgba(217,182,117,.12); }
+  0%, 100% { box-shadow: 0 0 18px 2px rgba(224,188,120,.55), 0 0 0 1px rgba(240,205,140,.6), 0 0 44px 6px rgba(217,182,117,.25); }
+  50% { box-shadow: 0 0 34px 8px rgba(240,205,140,.85), 0 0 0 3px rgba(240,205,140,.45), 0 0 80px 18px rgba(217,182,117,.4); }
 }
-.btn-forest.btn-glow::after { background: conic-gradient(from var(--glow-a), transparent 0 62%, rgba(176,133,58,.9) 76%, #D9B675 84%, rgba(176,133,58,.9) 90%, transparent 100%); }
+.btn-forest.btn-glow::after { background: conic-gradient(from var(--glow-a), transparent 0 55%, rgba(176,133,58,.95) 70%, #E9C987 80%, rgba(176,133,58,.95) 90%, transparent 100%); }
 
 /* ── Ticker ──────────────────────────────────────────────── */
 .ticker {
