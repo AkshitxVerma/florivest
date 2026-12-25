@@ -185,11 +185,13 @@ h1, h2, h3 { font-weight: 500; text-wrap: balance; letter-spacing: -0.03em; line
 .burger svg { width: 20px; height: 20px; }
 .mobile-menu {
   position: fixed; inset: 0; z-index: 90; background: var(--paper); color: var(--forest);
-  display: flex; flex-direction: column; padding: 20px var(--gutter) 28px; animation: fadein .25s;
+  display: flex; flex-direction: column; padding: 20px var(--gutter) 28px; animation: fadein .25s; overflow-y: auto;
 }
 @keyframes fadein { from { opacity: 0; } }
 .mobile-menu nav { display: grid; gap: 4px; margin-top: 40px; }
 .mobile-menu nav a { font-family: var(--serif); font-size: 40px; line-height: 1.2; text-decoration: none; letter-spacing: -0.02em; }
+.mobile-menu > * { flex: none; }
+.mobile-menu .msoc { margin-bottom: 28px; }
 .mobile-menu .btn { margin-top: auto; }
 .mobile-menu .close { align-self: flex-end; width: 44px; height: 44px; border-radius: 50%; border: 1px solid var(--line); background: none; cursor: pointer; display: grid; place-items: center; }
 .mobile-menu .close svg { width: 20px; height: 20px; }

@@ -1,4 +1,5 @@
 import { useEffect, useLayoutEffect, useRef, useState } from 'react';
+import { createPortal } from 'react-dom';
 import { site, whatsappHref } from '../config';
 import { Arrow, Close, Instagram, Menu, Telegram, WhatsApp } from './Icons';
 
@@ -77,7 +78,8 @@ export default function Header() {
           <button className="burger" aria-label="Open menu" aria-expanded={menu} onClick={() => setMenu(true)}><Menu /></button>
         </div>
       </div>
-      {menu && (
+      {/* Rendered on <body>: inside the header it would sit under the ticker and be clipped by the scrolled header's blur. */}
+      {menu && createPortal(
         <div className="mobile-menu" role="dialog" aria-modal="true" aria-label="Menu">
           <button className="close" aria-label="Close menu" onClick={() => setMenu(false)} autoFocus><Close /></button>
           <nav>
@@ -86,7 +88,8 @@ export default function Header() {
           </nav>
           <Socials className="msoc" />
           <a className="btn btn-forest btn-lg btn-glow" href={site.partnerLink} target="_blank" rel="noopener">Open Free Demat Account <Arrow /></a>
-        </div>
+        </div>,
+        document.body
       )}
     </header>
   );
