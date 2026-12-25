@@ -60,6 +60,7 @@ export default function Footer() {
                   <li><a href="#services">Services</a></li>
                   <li><a href="#sip">SIP calculator</a></li>
                   <li><a href="#news">Market news</a></li>
+                  <li><a href={site.brochure} target="_blank" rel="noopener" data-event="brochure_view">Client brochure (PDF)</a></li>
                   <li><a href="/learn/">Demat account guides</a></li>
                   <li><a href="#callback">Request a callback</a></li>
                   <li><a href={whatsappHref()} target="_blank" rel="noopener">Chat on WhatsApp</a></li>

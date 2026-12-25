@@ -15,6 +15,7 @@ export const site = {
   whatsappNumber: '917827764515', // digits only, with 91
   telegram: 'https://t.me/+cNyy50FcQNU2Mjg9',
   instagram: 'https://www.instagram.com/florivestt/',
+  brochure: '/brochure/florivest-client-brochure.pdf', // 8 pages; replace the file in public/brochure to update it
   email: '', // optional: shown only when filled in
   angelOne: {
     // Verify both against Angel One's current AP compliance kit before launch.

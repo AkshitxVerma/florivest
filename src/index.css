@@ -288,6 +288,21 @@ h1, h2, h3 { font-weight: 500; text-wrap: balance; letter-spacing: -0.03em; line
 .step h4 { font-size: 18px; font-weight: 600; margin: 6px 0 4px; letter-spacing: -0.01em; }
 .step p { font-size: 14.5px; color: #C9D3CC; }
 
+/* Client brochure card */
+.brochure { margin-top: clamp(56px, 7vw, 96px); padding: clamp(28px, 4vw, 56px); border: 1px solid var(--on-forest-line); border-radius: 20px; display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: clamp(28px, 5vw, 72px); align-items: center; }
+.brochure-art { position: relative; display: block; width: min(100%, 300px); aspect-ratio: 1 / 1.08; justify-self: center; }
+.brochure-art img { position: absolute; width: 68%; height: auto; border-radius: 6px; box-shadow: 0 18px 40px rgba(0,0,0,.35); transition: transform .4s var(--ease); }
+.brochure-art img:first-child { right: 0; top: 7%; transform: rotate(7deg); }
+.brochure-art img:last-child { left: 0; top: 0; transform: rotate(-3deg); }
+.brochure:hover .brochure-art img:first-child { transform: rotate(9deg) translateX(6px); }
+.brochure-copy h3 { font-family: var(--serif); font-weight: 400; font-size: clamp(28px, 3.4vw, 42px); line-height: 1.1; letter-spacing: -0.02em; }
+.brochure-copy p { margin: 14px 0 24px; font-size: 17px; color: #C9D3CC; max-width: 48ch; }
+.brochure-ctas { display: flex; flex-wrap: wrap; gap: 12px; }
+.brochure-copy small { display: block; margin-top: 14px; font-size: 14px; color: #C9D3CC; }
+@media (max-width: 860px) { .brochure { grid-template-columns: 1fr; } .brochure-art { width: min(78%, 260px); } }
+@media (max-width: 640px) { .brochure-ctas .btn { width: 100%; } }
+@media (prefers-reduced-motion: reduce) { .brochure-art img { transition: none; } }
+
 /* SIP */
 .sip { display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr); gap: 20px; }
 .sip-controls, .sip-result { background: #fff; border: 1px solid var(--line); border-radius: 20px; padding: clamp(24px, 3vw, 40px); }

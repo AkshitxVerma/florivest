@@ -1,7 +1,7 @@
 import ScrollReveal from './reactbits/ScrollReveal';
 import FadeContent from './reactbits/FadeContent';
 import { site } from '../config';
-import { Arrow } from './Icons';
+import { Arrow, Doc } from './Icons';
 
 const POINTS = [
   ['A desk in Delhi', 'Walk in or message us on WhatsApp. You talk to the same person every time, not a ticket queue.'],
@@ -51,6 +51,21 @@ export default function WhyUs() {
             </FadeContent>
           ))}
         </div>
+        <FadeContent className="brochure" duration={0.9}>
+          <a className="brochure-art" href={site.brochure} target="_blank" rel="noopener" tabIndex={-1} aria-hidden="true" data-event="brochure_view">
+            <img src="/brochure/benefits.webp" alt="" width={560} height={792} loading="lazy" />
+            <img src="/brochure/cover.webp" alt="" width={560} height={792} loading="lazy" />
+          </a>
+          <div className="brochure-copy">
+            <h3>Take the brochure with you</h3>
+            <p>What you get as a client, how joining works and the documents to keep ready. Read it now, or share it with family.</p>
+            <div className="brochure-ctas">
+              <a className="btn btn-brass" href={site.brochure} target="_blank" rel="noopener" data-event="brochure_view"><Doc /> Read the brochure</a>
+              <a className="btn btn-ghost" href={site.brochure} download="Florivest-Client-Brochure.pdf" data-event="brochure_download">Download PDF</a>
+            </div>
+            <small>8 pages, 1.4 MB</small>
+          </div>
+        </FadeContent>
       </div>
     </section>
   );
