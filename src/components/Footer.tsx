@@ -30,6 +30,7 @@ export default function Footer() {
                 <h4>About us</h4>
                 <p>
                   <strong>{site.apName}</strong> (Florivest) — Authorized Person of Angel One Limited.<br />
+                  AP code: {site.apCode}<br />
                   {filled(site.apRegistration) && <>AP Registration No.: {site.apRegistration}<br /></>}
                   {site.officeAddress}<br />
                   WhatsApp: <a href={whatsappHref()} target="_blank" rel="noopener">{site.whatsappDisplay}</a>

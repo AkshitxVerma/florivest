@@ -7,6 +7,7 @@ export const site = {
   brand: 'Florivest',
   partnerLink: 'https://a.aonelink.in/ANGOne/wesnmAL', // MEKB referral link (opens Angel One sign-up with referrer MEKB)
   apName: 'MEKB',
+  apCode: 'MEKB', // Angel One AP code, given by the owner on 25 Dec 2026
   apRegistration: '[ADD NSE / BSE / MCX AP registration no.]',
   officeAddress: 'Dwarka Sector 27, near Yashobhoomi Convention Centre, New Delhi',
   officeHours: 'Mon–Sat, 9:30 am – 6:30 pm',
