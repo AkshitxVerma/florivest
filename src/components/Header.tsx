@@ -66,6 +66,9 @@ export default function Header() {
               {t}
             </a>
           ))}
+          <a href={site.brochure} target="_blank" rel="noopener" className={target === site.brochure ? 'on' : ''} onMouseEnter={() => setHover(site.brochure)} onFocus={() => setHover(site.brochure)} onBlur={() => setHover(null)} data-event="brochure_view">
+            Brochure
+          </a>
         </nav>
         <div className="header-cta">
           <a className={`btn btn-sm btn-glow ${pastHero ? 'btn-brass' : 'btn-ghost'}`} href={site.partnerLink} target="_blank" rel="noopener" data-event="cta_open_account_click">
@@ -79,6 +82,7 @@ export default function Header() {
           <button className="close" aria-label="Close menu" onClick={() => setMenu(false)} autoFocus><Close /></button>
           <nav>
             {LINKS.map(([h, t]) => <a key={h} href={h} onClick={() => setMenu(false)}>{t}</a>)}
+            <a href={site.brochure} target="_blank" rel="noopener" onClick={() => setMenu(false)} data-event="brochure_view">Brochure</a>
           </nav>
           <Socials className="msoc" />
           <a className="btn btn-forest btn-lg btn-glow" href={site.partnerLink} target="_blank" rel="noopener">Open Free Demat Account <Arrow /></a>

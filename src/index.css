@@ -170,6 +170,8 @@ h1, h2, h3 { font-weight: 500; text-wrap: balance; letter-spacing: -0.03em; line
   color: var(--paper); text-decoration: none; transition: color .25s;
 }
 .navpill a.on { color: var(--forest-deep); }
+.navpill a { white-space: nowrap; }
+@media (max-width: 1240px) { .navpill a { padding-left: 11px; padding-right: 11px; font-size: 14px; } }
 .navpill .slider {
   position: absolute; z-index: 0; top: 5px; bottom: 5px; border-radius: 999px; background: var(--paper);
   transition: left .35s var(--ease), width .35s var(--ease), opacity .25s; opacity: 0;
